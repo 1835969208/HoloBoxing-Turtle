@@ -63,14 +63,9 @@
 
 ## 🧠 Tactics & Architecture at a Glance
 
-```mermaid
-flowchart LR
-    A(["⏱️ 0s Start"]) --> B["🛡️ Head 1 · Figure-8 Low Splay<br/>0.71m Arm Span · Active Roll-Bracing"]
-    B -- "Back-Mounted<br/>(3D Spine Pin Gate)" --> C["🔄 Head 2 · Frozen Anti-Pin<br/>Push-Up Buck-Flip / Crawl Tear-Out"]
-    C -- "Escaped" --> B
-    B -- "t ≥ 30s Breakout<br/>or Score Deficit ≤ -2" --> D["🥊 Head 3 · Rise + Dual-Piston Jab<br/>2.85Hz Straight Jab / Dorsal Hammer"]
-    D -- "Pinned" --> C
-```
+<p align="center">
+  <img src="assets/figures/tactical_state_machine_en.svg" alt="60s Tactical State Machine" width="100%"/>
+</p>
 
 <table>
   <tr>

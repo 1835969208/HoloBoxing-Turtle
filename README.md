@@ -67,14 +67,9 @@
 
 ### 1. 60 秒战术状态机
 
-```mermaid
-flowchart LR
-    A(["⏱️ 0s 开局"]) --> B["🛡️ Head 1 · 八字低头稳趴<br/>双臂大张 0.71m · 挤压横向微调"]
-    B -- "对手骑背压制<br/>(3D 主轴门控触发)" --> C["🔄 Head 2 · 防压背反杀<br/>俯卧撑顶翻 / 强力爬行脱困"]
-    C -- "脱离压制" --> B
-    B -- "t ≥ 30s 破僵<br/>或 真实失分 ≤ -2" --> D["🥊 Head 3 · 起身双活塞直拳<br/>2.85Hz 窄走廊直刺 / 低位背锤"]
-    D -- "被压背" --> C
-```
+<p align="center">
+  <img src="assets/figures/tactical_state_machine.svg" alt="60s Tactical State Machine" width="100%"/>
+</p>
 
 ### 2. 三大核心支柱 (`Unified-V9 Splay v3`)
 

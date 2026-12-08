@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 440" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="smBgEn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090e1a"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0b1324"/>
+    </linearGradient>
+    <linearGradient id="h1CardEn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#065f46" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.94"/>
+    </linearGradient>
+    <linearGradient id="h2CardEn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9a3412" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.94"/>
+    </linearGradient>
+    <linearGradient id="h3CardEn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e40af" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.94"/>
+    </linearGradient>
+    <linearGradient id="timeBarEn" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="48%" stop-color="#10b981"/>
+      <stop offset="52%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <marker id="arrGreenEn" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrOrangeEn" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#fb923c"/>
+    </marker>
+    <marker id="arrBlueEn" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrPinkEn" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#f472b6"/>
+    </marker>
+  </defs>
+
+  <rect x="4" y="4" width="1112" height="432" rx="18" fill="url(#smBgEn)" stroke="#1e293b" stroke-width="2"/>
+
+  <g stroke="#ffffff" stroke-opacity="0.03" stroke-width="1">
+    <line x1="0" y1="88" x2="1120" y2="88"/>
+    <line x1="0" y1="176" x2="1120" y2="176"/>
+    <line x1="0" y1="264" x2="1120" y2="264"/>
+    <line x1="0" y1="352" x2="1120" y2="352"/>
+  </g>
+
+  <text x="560" y="36" text-anchor="middle" font-size="19" font-weight="800" fill="#f8fafc">60-Second Tactical State Machine &amp; Differentiable Gate Routing</text>
+  <text x="560" y="56" text-anchor="middle" font-size="12" fill="#94a3b8">Smooth spherical latent blending across S³¹ via differentiable ramps (Zero Hard Branches · Zero Forbidden ONNX Ops)</text>
+
+  <!-- Start -->
+  <rect x="24" y="246" width="88" height="48" rx="24" fill="#064e3b" fill-opacity="0.55" stroke="#34d399" stroke-width="1.8"/>
+  <circle cx="44" cy="262" r="4" fill="#34d399"/>
+  <text x="74" y="266" text-anchor="middle" font-size="12.5" font-weight="800" fill="#ecfdf5">0.0s</text>
+  <text x="68" y="283" text-anchor="middle" font-size="10.5" fill="#6ee7b7">Bout Start</text>
+  <line x1="112" y1="270" x2="139" y2="270" stroke="#34d399" stroke-width="2.2" marker-end="url(#arrGreenEn)"/>
+
+  <!-- Head 2 -->
+  <rect x="420" y="72" width="300" height="104" rx="14" fill="url(#h2CardEn)" stroke="#fb923c" stroke-width="2"/>
+  <rect x="434" y="84" width="120" height="20" rx="10" fill="#ea580c" fill-opacity="0.35" stroke="#fb923c" stroke-width="1"/>
+  <text x="494" y="98" text-anchor="middle" font-size="10" font-weight="700" fill="#fed7aa">HIGHEST PRIORITY</text>
+  <text x="706" y="98" text-anchor="end" font-size="10.5" font-weight="700" fill="#fdba74">PINS64: 89.1% NL</text>
+  <circle cx="443" cy="120" r="5" fill="#fb923c"/>
+  <text x="455" y="125" font-size="15" font-weight="800" fill="#fff7ed">Head 2 · 3D Anti-Pin Escape</text>
+  <text x="436" y="146" font-size="11.5" fill="#fed7aa">• Push-Up Buck-Flip &amp; Power-Crawl Tear-Out</text>
+  <text x="436" y="164" font-size="11" fill="#fdba74">• 100% Frozen Specialist · Zero-Deadzone Ramp</text>
+
+  <!-- Head 1 -->
+  <rect x="146" y="200" width="276" height="142" rx="14" fill="url(#h1CardEn)" stroke="#10b981" stroke-width="2"/>
+  <rect x="160" y="212" width="110" height="20" rx="10" fill="#059669" fill-opacity="0.35" stroke="#34d399" stroke-width="1"/>
+  <text x="215" y="226" text-anchor="middle" font-size="10" font-weight="700" fill="#a7f3d0">0s – 30s Defense</text>
+  <text x="408" y="226" text-anchor="end" font-size="10.5" font-weight="700" fill="#6ee7b7">KO80: -27.3%</text>
+  <circle cx="168" cy="250" r="5" fill="#34d399"/>
+  <text x="180" y="255" font-size="15" font-weight="800" fill="#ecfdf5">Head 1 · Figure-8 Low Splay</text>
+  <text x="162" y="276" font-size="11.5" fill="#d1fae5">• 1.19s settle: 0.71m arm span · 0.27m low head</text>
+  <text x="162" y="295" font-size="11.5" fill="#d1fae5">• Active lateral bracing safely above 0.30m line</text>
+  <rect x="162" y="308" width="244" height="22" rx="6" fill="#065f46" fill-opacity="0.6"/>
+  <text x="284" y="323" text-anchor="middle" font-size="10.5" font-weight="700" fill="#6ee7b7">★ Trips rushing upright strikers into 3s KOs</text>
+
+  <!-- Head 3 -->
+  <rect x="726" y="200" width="366" height="142" rx="14" fill="url(#h3CardEn)" stroke="#38bdf8" stroke-width="2"/>
+  <rect x="740" y="212" width="132" height="20" rx="10" fill="#0284c7" fill-opacity="0.35" stroke="#38bdf8" stroke-width="1"/>
+  <text x="806" y="226" text-anchor="middle" font-size="10" font-weight="700" fill="#bae6fd">Breakout &amp; Counter</text>
+  <text x="1078" y="226" text-anchor="end" font-size="10.5" font-weight="700" fill="#7dd3fc">94.5% Bullseye</text>
+  <circle cx="748" cy="250" r="5" fill="#38bdf8"/>
+  <text x="760" y="255" font-size="15" font-weight="800" fill="#eff6ff">Head 3 · Rise + Dual-Piston Jab</text>
+  <text x="742" y="276" font-size="11.5" fill="#dbeafe">• Dual-condition anti-backfall stand-up bridge</text>
+  <rect x="742" y="288" width="334" height="21" rx="5" fill="#1e40af" fill-opacity="0.48"/>
+  <text x="752" y="302" font-size="10.5" font-weight="600" fill="#93c5fd">▸ vs Upright (≥0.48m): 2.85 Hz straight piston jab</text>
+  <rect x="742" y="313" width="334" height="21" rx="5" fill="#1e3a8a" fill-opacity="0.48"/>
+  <text x="752" y="327" font-size="10.5" font-weight="600" fill="#bfdbfe">▸ vs Crawler (≤0.45m): Low dorsal hammer strikes</text>
+
+  <!-- Left Arcs -->
+  <path d="M 236 200 C 236 112, 325 106, 413 106" fill="none" stroke="#fb923c" stroke-width="2.2" marker-end="url(#arrOrangeEn)"/>
+  <rect x="192" y="94" width="180" height="24" rx="12" fill="#1e293b" stroke="#fb923c" stroke-width="1.3"/>
+  <text x="282" y="110" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fdba74">▲ Back-Mounted (3D Pin Gate)</text>
+
+  <path d="M 420 152 C 365 152, 345 168, 345 193" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arrGreenEn)"/>
+  <rect x="292" y="142" width="110" height="21" rx="10.5" fill="#0f172a" stroke="#34d399" stroke-width="1.1"/>
+  <text x="347" y="156" text-anchor="middle" font-size="10" font-weight="700" fill="#6ee7b7">✓ Escaped (&lt;30s)</text>
+
+  <!-- Right Arcs -->
+  <path d="M 906 200 C 906 112, 815 106, 727 106" fill="none" stroke="#fb923c" stroke-width="2.2" marker-end="url(#arrOrangeEn)"/>
+  <rect x="762" y="94" width="194" height="24" rx="12" fill="#1e293b" stroke="#fb923c" stroke-width="1.3"/>
+  <text x="859" y="110" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fdba74">▲ Pinned in Scramble → H2 Flip</text>
+
+  <path d="M 720 152 C 775 152, 795 168, 795 193" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4,3" marker-end="url(#arrBlueEn)"/>
+  <rect x="740" y="142" width="114" height="21" rx="10.5" fill="#0f172a" stroke="#38bdf8" stroke-width="1.1"/>
+  <text x="797" y="156" text-anchor="middle" font-size="10" font-weight="700" fill="#7dd3fc">✓ Resume Striking</text>
+
+  <!-- Center Triggers -->
+  <line x1="422" y1="250" x2="719" y2="250" stroke="#38bdf8" stroke-width="2.4" marker-end="url(#arrBlueEn)"/>
+  <rect x="466" y="237" width="212" height="26" rx="13" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="572" y="254" text-anchor="middle" font-size="11" font-weight="700" fill="#e0f2fe">▸ t ≥ 30.0s Auto Breakout Rise</text>
+
+  <line x1="422" y1="296" x2="719" y2="296" stroke="#f472b6" stroke-width="2.4" marker-end="url(#arrPinkEn)"/>
+  <rect x="450" y="283" width="244" height="26" rx="13" fill="#500724" stroke="#f472b6" stroke-width="1.3"/>
+  <text x="572" y="300" text-anchor="middle" font-size="11" font-weight="700" fill="#fce7f3">▸ Score Deficit ≤ -2 Early Counter</text>
+
+  <!-- Timeline -->
+  <rect x="146" y="364" width="946" height="50" rx="12" fill="#1e293b" fill-opacity="0.72" stroke="#334155" stroke-width="1.2"/>
+  <rect x="168" y="379" width="902" height="6" rx="3" fill="url(#timeBarEn)"/>
+  <circle cx="168" cy="382" r="6" fill="#10b981" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="619" cy="382" r="7" fill="#38bdf8" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="1070" cy="382" r="6" fill="#818cf8" stroke="#ffffff" stroke-width="2"/>
+
+  <text x="168" y="404" text-anchor="start" font-size="10.5" font-weight="700" fill="#34d399">0s Start</text>
+  <text x="393" y="404" text-anchor="middle" font-size="11" font-weight="600" fill="#a7f3d0">0–30s: Stillness Overcomes Motion · Collision Defense &amp; Counter KOs</text>
+  <text x="619" y="404" text-anchor="middle" font-size="11" font-weight="800" fill="#38bdf8">30.0s Breakout</text>
+  <text x="845" y="404" text-anchor="middle" font-size="11" font-weight="600" fill="#bae6fd">30–60s: Full Stand-Up · 2.85 Hz Dual-Piston Straight Jab Scoring</text>
+  <text x="1070" y="404" text-anchor="end" font-size="10.5" font-weight="700" fill="#a5b4fc">60s End</text>
+</svg>
