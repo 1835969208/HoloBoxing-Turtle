@@ -107,11 +107,11 @@
   <rect x="942" y="92" width="166" height="114" rx="12" fill="#faf5ff" stroke="#8b5cf6" stroke-width="1.8" stroke-dasharray="5,3"/>
   <rect x="942" y="92" width="166" height="26" rx="12" fill="#7c3aed"/>
   <rect x="942" y="106" width="166" height="12" fill="#7c3aed"/>
-  <text x="1025" y="110" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">🚀 Next · 社区共建</text>
-  <text x="954" y="136" font-size="11" font-weight="700" fill="#4c1d95">破静态靶与意志传承</text>
-  <text x="954" y="154" font-size="10.5" fill="#5b21b6">• 攻势检测动态提前起身</text>
-  <text x="954" y="170" font-size="10.5" fill="#5b21b6">• 切角步法破静态高架防守</text>
-  <text x="954" y="192" font-size="10" font-weight="700" fill="#6d28d9">欢迎 Issue / PR 接力进化！</text>
+  <text x="1025" y="110" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">🚀 Next · 社区心愿</text>
+  <text x="954" y="136" font-size="11" font-weight="700" fill="#4c1d95">破静态靶 &amp; 必杀腿法</text>
+  <text x="954" y="154" font-size="10.5" fill="#5b21b6">• 攻势检测破静态高架防守</text>
+  <text x="954" y="170" font-size="10.5" fill="#5b21b6">• 练成一击必杀腿部 KO 绝技</text>
+  <text x="954" y="192" font-size="10" font-weight="700" fill="#6d28d9">欢迎 Issue / PR 接力圆梦！</text>
 
   <!-- Bottom Legend Bar -->
   <text x="570" y="468" text-anchor="middle" font-size="11.5" fill="#64748b">💡 全部 6 代里程碑自包含 ONNX 模型（v1 ~ v6）均已收录于 checkpoints/ 目录，支持一键对比评测</text>

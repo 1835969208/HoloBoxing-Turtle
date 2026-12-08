@@ -56,7 +56,8 @@
 
 - 🎯 **Serendipitous Discovery**: We originally set out to train **leg combat skills (leg sweeps & chest kicks)** on top of the frozen [HoloMotion V2](https://github.com/HorizonRobotics/HoloMotion) controller. During RL training, an unexpected tactic emerged: holding a wide, low stance safely above the `0.30 m` KO line caused aggressive upright strikers to trip over us into 3-second KOs.
 - 🔥 **Passing the Torch**: Although our team stopped at the preliminaries, we are open-sourcing our **entire training codebase and 6 milestone models** so the community can carry the Turtle Style forward!
-- 🤝 **Open Challenge**: Our main limitation is **breaking passive / static upright opponents** consistently—join the discussion in [Issues](../../issues/new?template=static_opponent_idea.md)!
+- 🦵 **Our Unfinished Dream — One-Hit-KO Leg Skills**: Even though our leg-skill experiments led us to the Turtle Style, we still hope a competitor out there truly masters a **one-hit-KO leg attack** (a clean leg sweep or explosive front chest kick that topples the opponent straight into a `+1000` KO!).
+- 🤝 **Open Challenge**: Our main limitation is **breaking passive / static upright opponents** consistently—join the discussion in [Issues](../../issues)!
 
 <img src="assets/figures/divider.svg" width="100%"/>
 
@@ -185,11 +186,22 @@ python scripts/eval/run_all_models_gauntlet_v3.py
 
 <img src="assets/figures/divider.svg" width="100%"/>
 
-## 🧩 Open Challenge: Static Opponents
+## 🧩 Open Challenges &amp; Community Wishlist
 
-> [!WARNING]
-> **Known Weakness**: Against **completely stationary / passive upright opponents**, spending 30s in low defense leaves only 30s to score, where breaking static guards consistently above `5 N·s / 20 ms` remains unstable.  
-> 👉 **[Share your breakout ideas in Issues!](../../issues/new?template=static_opponent_idea.md)**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⚠️ Challenge 1: Breaking Static Upright Opponents</h4>
+      <p>Against completely stationary or passive upright guards, spending 30s in low defense leaves only 30s to score, where landing consistent <code>≥ 5 N·s / 20 ms</code> strikes remains unstable.</p>
+      <p>👉 <a href="../../issues/new?template=static_opponent_idea.md"><b>Share Static-Opponent Breakout Ideas</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🦵 Wish 2: True One-Hit-KO Leg Attack Skills</h4>
+      <p>While foot contacts don't add 1 point directly, an explosive <b>leg sweep</b> or <b>front chest kick</b> that topples the opponent triggers an instant <b>+1000-point KO</b>! Early scripts are in <code>scripts/early_exploration/</code>—we hope someone makes this dream reality!</p>
+      <p>👉 <a href="../../issues/new?template=one_hit_ko_leg_skill.md"><b>Discuss One-Hit-KO Leg Skills</b></a></p>
+    </td>
+  </tr>
+</table>
 
 <img src="assets/figures/divider.svg" width="100%"/>
 
