@@ -96,7 +96,7 @@
 </table>
 
 <p align="center">
-  <img src="assets/figures/turtle_architecture.svg" alt="System Architecture" width="98%"/>
+  <img src="assets/figures/turtle_architecture_en.svg" alt="System Architecture" width="100%"/>
 </p>
 
 <img src="assets/figures/divider.svg" width="100%"/>

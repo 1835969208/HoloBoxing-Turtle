@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 390" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="archBgEn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090e1a"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0b1324"/>
+    </linearGradient>
+    <linearGradient id="onnxBoxEn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="decGradEn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0369a1" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="holoCardEn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e7490" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0.96"/>
+    </linearGradient>
+    <marker id="arSlateEn" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="arCyanEn" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arPurpleEn" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#c084fc"/>
+    </marker>
+  </defs>
+
+  <rect x="4" y="4" width="1112" height="382" rx="18" fill="url(#archBgEn)" stroke="#1e293b" stroke-width="2"/>
+
+  <g stroke="#ffffff" stroke-opacity="0.03" stroke-width="1">
+    <line x1="0" y1="95" x2="1120" y2="95"/>
+    <line x1="0" y1="190" x2="1120" y2="190"/>
+    <line x1="0" y1="285" x2="1120" y2="285"/>
+  </g>
+
+  <text x="560" y="36" text-anchor="middle" font-size="19" font-weight="800" fill="#f8fafc">Unified-V9 Splay v3 — System Architecture</text>
+
+  <!-- Obs -->
+  <rect x="28" y="108" width="156" height="176" rx="14" fill="#1e293b" fill-opacity="0.7" stroke="#475569" stroke-width="1.8"/>
+  <text x="106" y="136" text-anchor="middle" font-size="14.5" font-weight="800" fill="#f8fafc">Observation</text>
+  <rect x="54" y="146" width="104" height="22" rx="11" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="106" y="161" text-anchor="middle" font-size="11" font-weight="700" fill="#7dd3fc">[1, 1097] fp32</text>
+  <text x="44" y="194" font-size="11.5" fill="#cbd5e1">• Ego History  1080</text>
+  <text x="44" y="218" font-size="11.5" fill="#cbd5e1">• Opp Keypoints  15</text>
+  <text x="44" y="242" font-size="11.5" fill="#cbd5e1">• Time &amp; Score    2</text>
+  <text x="106" y="270" text-anchor="middle" font-size="10.5" font-weight="700" fill="#94a3b8">50 Hz Input</text>
+
+  <!-- Single-file ONNX Container -->
+  <rect x="220" y="62" width="664" height="264" rx="16" fill="url(#onnxBoxEn)" stroke="#6366f1" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <rect x="238" y="51" width="270" height="22" rx="11" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.2"/>
+  <text x="373" y="66" text-anchor="middle" font-size="10.5" font-weight="700" fill="#c7d2fe">Stateless Single-File Policy ONNX (11.1 MB)</text>
+
+  <path d="M 184 166 L 242 114" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arSlateEn)"/>
+  <path d="M 184 188 L 242 172" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arSlateEn)"/>
+  <path d="M 184 210 L 242 230" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arSlateEn)"/>
+  <path d="M 184 242 L 242 288" fill="none" stroke="#c084fc" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arPurpleEn)"/>
+
+  <!-- Head 1 -->
+  <rect x="248" y="90" width="210" height="46" rx="11" fill="#064e3b" fill-opacity="0.65" stroke="#10b981" stroke-width="1.8"/>
+  <circle cx="268" cy="113" r="5" fill="#34d399"/>
+  <text x="282" y="110" font-size="13.5" font-weight="800" fill="#ecfdf5">Head 1 · Figure-8 Splay</text>
+  <text x="282" y="126" font-size="10.5" fill="#6ee7b7">0–30s Low Defense</text>
+
+  <!-- Head 2 -->
+  <rect x="248" y="148" width="210" height="46" rx="11" fill="#7c2d12" fill-opacity="0.65" stroke="#fb923c" stroke-width="1.8"/>
+  <circle cx="268" cy="171" r="5" fill="#fb923c"/>
+  <text x="282" y="168" font-size="13.5" font-weight="800" fill="#fff7ed">Head 2 · 3D Anti-Pin</text>
+  <text x="282" y="184" font-size="10.5" fill="#fdba74">100% Frozen Specialist</text>
+
+  <!-- Head 3 -->
+  <rect x="248" y="206" width="210" height="46" rx="11" fill="#1e3a8a" fill-opacity="0.65" stroke="#38bdf8" stroke-width="1.8"/>
+  <circle cx="268" cy="229" r="5" fill="#38bdf8"/>
+  <text x="282" y="226" font-size="13.5" font-weight="800" fill="#eff6ff">Head 3 · Rise &amp; Jab</text>
+  <text x="282" y="242" font-size="10.5" fill="#93c5fd">2.85 Hz Piston / Hammer</text>
+
+  <!-- 3D Gate -->
+  <rect x="248" y="268" width="210" height="42" rx="11" fill="#3b0764" fill-opacity="0.65" stroke="#c084fc" stroke-width="1.6"/>
+  <text x="353" y="287" text-anchor="middle" font-size="12.5" font-weight="800" fill="#f3e8ff">3D Physics Gate Router</text>
+  <text x="353" y="302" text-anchor="middle" font-size="10" fill="#d8b4fe">Pin · Roll · Score Trigger</text>
+
+  <!-- Blending Hub -->
+  <rect x="502" y="130" width="144" height="96" rx="14" fill="#1e1b4b" fill-opacity="0.85" stroke="#a78bfa" stroke-width="2"/>
+  <text x="574" y="160" text-anchor="middle" font-size="13.5" font-weight="800" fill="#ede9fe">Latent Blending</text>
+  <rect x="524" y="172" width="100" height="22" rx="11" fill="#0f172a" stroke="#a78bfa" stroke-width="1.1"/>
+  <text x="574" y="187" text-anchor="middle" font-size="11" font-weight="700" fill="#ddd6fe">z ∈ S³¹ (32D)</text>
+  <text x="574" y="212" text-anchor="middle" font-size="10" fill="#a5b4fc">L2 Spherical Norm</text>
+
+  <path d="M 458 113 L 496 155" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#arSlateEn)"/>
+  <path d="M 458 171 L 496 176" fill="none" stroke="#fb923c" stroke-width="2" marker-end="url(#arSlateEn)"/>
+  <path d="M 458 229 L 496 197" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arSlateEn)"/>
+  <path d="M 458 289 C 540 289, 574 270, 574 233" fill="none" stroke="#c084fc" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arPurpleEn)"/>
+
+  <!-- Shared Decoder -->
+  <line x1="646" y1="178" x2="682" y2="178" stroke="#38bdf8" stroke-width="2.2" marker-end="url(#arCyanEn)"/>
+
+  <rect x="688" y="114" width="174" height="128" rx="14" fill="url(#decGradEn)" stroke="#38bdf8" stroke-width="2"/>
+  <text x="775" y="144" text-anchor="middle" font-size="14" font-weight="800" fill="#f0f9ff">Shared 32D Decoder</text>
+  <text x="775" y="165" text-anchor="middle" font-size="11" fill="#bae6fd">4-Modal Motion Prior</text>
+  <rect x="712" y="182" width="126" height="24" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="775" y="198" text-anchor="middle" font-size="11" font-weight="700" fill="#7dd3fc">Pose [1, 225]</text>
+  <text x="775" y="226" text-anchor="middle" font-size="10" fill="#94a3b8">5 Horizons × 5 Keypoints</text>
+
+  <!-- HoloMotion + G1 -->
+  <line x1="862" y1="178" x2="914" y2="178" stroke="#38bdf8" stroke-width="2.4" marker-end="url(#arCyanEn)"/>
+
+  <rect x="922" y="108" width="170" height="176" rx="14" fill="url(#holoCardEn)" stroke="#22d3ee" stroke-width="2"/>
+  <rect x="954" y="120" width="106" height="19" rx="9.5" fill="#164e63" stroke="#22d3ee" stroke-width="1"/>
+  <text x="1007" y="133" text-anchor="middle" font-size="9.5" font-weight="700" fill="#a5f3fc">FROZEN BASE</text>
+  <text x="1007" y="160" text-anchor="middle" font-size="15" font-weight="800" fill="#ecfeff">HoloMotion V2</text>
+  <text x="1007" y="180" text-anchor="middle" font-size="11" fill="#a5f3fc">Whole-Body Controller</text>
+  <line x1="944" y1="196" x2="1070" y2="196" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="940" y="210" width="134" height="54" rx="10" fill="#0284c7" fill-opacity="0.35" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="1007" y="233" text-anchor="middle" font-size="13.5" font-weight="800" fill="#ffffff">Unitree G1</text>
+  <text x="1007" y="251" text-anchor="middle" font-size="10.5" fill="#bae6fd">29-DOF · 200 Hz Physics</text>
+
+  <!-- Bottom KPI Pills -->
+  <g transform="translate(220, 342)">
+    <rect x="0" y="0" width="208" height="28" rx="14" fill="#1e293b" stroke="#334155"/>
+    <text x="104" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="#cbd5e1">Pass-3D Fused · 0 Forbidden Ops</text>
+
+    <rect x="228" y="0" width="208" height="28" rx="14" fill="#1e293b" stroke="#334155"/>
+    <text x="332" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="#34d399">8.65 ms Full-Chain (115.7 FPS)</text>
+
+    <rect x="456" y="0" width="208" height="28" rx="14" fill="#1e293b" stroke="#334155"/>
+    <text x="560" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="#7dd3fc">Prior Recon Error: 1.72 cm</text>
+  </g>
+</svg>
