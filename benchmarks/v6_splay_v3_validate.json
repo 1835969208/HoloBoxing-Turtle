@@ -74,28 +74,28 @@
     "gpu_telemetry_before": {
       "fields": "index,uuid,name,driver_version,pstate,utilization.gpu,memory.used,memory.total,clocks.current.sm,clocks.current.memory,power.draw",
       "rows": [
-        "0, GPU-fdea1e57-012d-78fa-6615-c1725d33ebee, NVIDIA L40, 535.161.08, P0, 56, 3653, 46068, 2490, 9000, 87.64",
-        "1, GPU-4f4d5023-e606-45cc-a664-458b786cba5d, NVIDIA L40, 535.161.08, P0, 57, 3494, 46068, 2490, 9000, 88.86",
-        "2, GPU-1f160bf0-6cc1-86b8-b326-28fe4b82bf03, NVIDIA A800 80GB PCIe, 535.161.08, P0, 72, 2982, 81920, 1410, 1512, 70.67",
-        "3, GPU-16e682fd-bc74-88bc-26e8-2c31aced2ae7, NVIDIA A800 80GB PCIe, 535.161.08, P0, 75, 2980, 81920, 1410, 1512, 68.93",
-        "4, GPU-94b0bf3f-aa07-c45d-58de-f6c2696bd073, NVIDIA L40, 535.161.08, P0, 12, 2734, 46068, 2490, 9000, 81.38",
-        "5, GPU-421969cd-ac55-e31d-6d8c-e432401cfac0, NVIDIA L40, 535.161.08, P0, 56, 3522, 46068, 2490, 9000, 90.94",
-        "6, GPU-f9a87026-df32-beac-27a7-96aaff0cd8da, NVIDIA L40, 535.161.08, P8, 0, 3, 46068, 210, 405, 32.11",
-        "7, GPU-ab1b247c-b1af-197c-b071-f20b058eb77b, NVIDIA L40, 535.161.08, P0, 59, 3532, 46068, 2490, 9000, 88.78"
+        "0, GPU-REDACTED, NVIDIA L40, 535.161.08, P0, 56, 3653, 46068, 2490, 9000, 87.64",
+        "1, GPU-REDACTED, NVIDIA L40, 535.161.08, P0, 57, 3494, 46068, 2490, 9000, 88.86",
+        "2, GPU-REDACTED, NVIDIA A800 80GB PCIe, 535.161.08, P0, 72, 2982, 81920, 1410, 1512, 70.67",
+        "3, GPU-REDACTED, NVIDIA A800 80GB PCIe, 535.161.08, P0, 75, 2980, 81920, 1410, 1512, 68.93",
+        "4, GPU-REDACTED, NVIDIA L40, 535.161.08, P0, 12, 2734, 46068, 2490, 9000, 81.38",
+        "5, GPU-REDACTED, NVIDIA L40, 535.161.08, P0, 56, 3522, 46068, 2490, 9000, 90.94",
+        "6, GPU-REDACTED, NVIDIA L40, 535.161.08, P8, 0, 3, 46068, 210, 405, 32.11",
+        "7, GPU-REDACTED, NVIDIA L40, 535.161.08, P0, 59, 3532, 46068, 2490, 9000, 88.78"
       ],
       "units": "utilization percent; memory MiB; clocks MHz; power W"
     },
     "gpu_telemetry_after": {
       "fields": "index,uuid,name,driver_version,pstate,utilization.gpu,memory.used,memory.total,clocks.current.sm,clocks.current.memory,power.draw",
       "rows": [
-        "0, GPU-fdea1e57-012d-78fa-6615-c1725d33ebee, NVIDIA L40, 535.161.08, P0, 56, 3653, 46068, 2490, 9000, 87.04",
-        "1, GPU-4f4d5023-e606-45cc-a664-458b786cba5d, NVIDIA L40, 535.161.08, P0, 57, 3494, 46068, 2490, 9000, 88.16",
-        "2, GPU-1f160bf0-6cc1-86b8-b326-28fe4b82bf03, NVIDIA A800 80GB PCIe, 535.161.08, P0, 73, 2982, 81920, 1410, 1512, 69.84",
-        "3, GPU-16e682fd-bc74-88bc-26e8-2c31aced2ae7, NVIDIA A800 80GB PCIe, 535.161.08, P0, 70, 2980, 81920, 1410, 1512, 68.07",
-        "4, GPU-94b0bf3f-aa07-c45d-58de-f6c2696bd073, NVIDIA L40, 535.161.08, P0, 26, 2734, 46068, 2490, 9000, 87.76",
-        "5, GPU-421969cd-ac55-e31d-6d8c-e432401cfac0, NVIDIA L40, 535.161.08, P0, 58, 3522, 46068, 2490, 9000, 91.18",
-        "6, GPU-f9a87026-df32-beac-27a7-96aaff0cd8da, NVIDIA L40, 535.161.08, P8, 0, 3, 46068, 210, 405, 32.10",
-        "7, GPU-ab1b247c-b1af-197c-b071-f20b058eb77b, NVIDIA L40, 535.161.08, P0, 56, 3532, 46068, 2490, 9000, 88.69"
+        "0, GPU-REDACTED, NVIDIA L40, 535.161.08, P0, 56, 3653, 46068, 2490, 9000, 87.04",
+        "1, GPU-REDACTED, NVIDIA L40, 535.161.08, P0, 57, 3494, 46068, 2490, 9000, 88.16",
+        "2, GPU-REDACTED, NVIDIA A800 80GB PCIe, 535.161.08, P0, 73, 2982, 81920, 1410, 1512, 69.84",
+        "3, GPU-REDACTED, NVIDIA A800 80GB PCIe, 535.161.08, P0, 70, 2980, 81920, 1410, 1512, 68.07",
+        "4, GPU-REDACTED, NVIDIA L40, 535.161.08, P0, 26, 2734, 46068, 2490, 9000, 87.76",
+        "5, GPU-REDACTED, NVIDIA L40, 535.161.08, P0, 58, 3522, 46068, 2490, 9000, 91.18",
+        "6, GPU-REDACTED, NVIDIA L40, 535.161.08, P8, 0, 3, 46068, 210, 405, 32.10",
+        "7, GPU-REDACTED, NVIDIA L40, 535.161.08, P0, 56, 3532, 46068, 2490, 9000, 88.69"
       ],
       "units": "utilization percent; memory MiB; clocks MHz; power W"
     },

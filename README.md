@@ -1,14 +1,13 @@
 <div align="center">
 
-<img src="assets/figures/hero_banner.svg" alt="HoloBoxing-Turtle Banner" width="100%"/>
+<img src="assets/figures/hero_banner.svg" alt="HoloBoxing-Turtle 与 v6 关键指标" width="100%"/>
 
 <br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Robot-Unitree%20G1-0ea5e9?style=for-the-badge&logo=robotframework&logoColor=white" alt="Unitree G1"/>
-  <img src="https://img.shields.io/badge/Base-HoloMotion%20V2-2563eb?style=for-the-badge" alt="HoloMotion V2"/>
-  <img src="https://img.shields.io/badge/Gauntlet-211W%20%2F%2031D%20%2F%2055L-10b981?style=for-the-badge" alt="297 Gauntlet"/>
-  <img src="https://img.shields.io/badge/ONNX-11.1%20MB%20%C2%B7%20115.7%20FPS-8b5cf6?style=for-the-badge" alt="ONNX"/>
+  <a href="https://github.com/1835969208/HoloBoxing-Turtle/actions/workflows/ci.yml">
+    <img src="https://github.com/1835969208/HoloBoxing-Turtle/actions/workflows/ci.yml/badge.svg?branch=main" alt="Repository checks"/>
+  </a>
   <img src="https://img.shields.io/badge/License-MIT-475569?style=for-the-badge" alt="MIT"/>
 </p>
 
@@ -57,7 +56,7 @@
 > **“本来想练绝世腿法，结果悟出了以静制动。”**
 
 - 🎯 **意外的涌现**：我们最初想在冻结的 [HoloMotion V2](https://github.com/HorizonRobotics/HoloMotion) 控制器上拓展 **扫堂腿、正蹬腿** 等腿部技能，却在 RL 训练中意外发现——**压低重心稳守 `0.30 m` KO 红线之上时，主动冲撞的站立对手极易自己绊倒 KO**，“乌龟流”由此诞生。
-- 🔥 **意志的传承**：很遗憾我们队伍止步初赛，但整套低姿博弈、3D 防压背与算子融合架构很有实战与研究趣味。我们将 **全套训练代码 + 6 代演进模型** 完整开源，**希望大家在赛场上继续传承“乌龟流”的意志！**
+- 🔥 **意志的传承**：很遗憾我们队伍止步初赛，但整套低姿博弈、3D 防压背与算子融合架构很有实战与研究趣味。我们将 **训练代码、算子融合导出器、评测脚本和 6 代 ONNX 模型** 完整开源，**希望大家在赛场上继续传承“乌龟流”的意志！**
 - 🦵 **未竟的腿法梦**：虽然我们阴差阳错走通了乌龟流，但心里依然保留着最初的执念——**衷心希望有选手能真正训练出“一击必杀”的腿部攻击技能**（哪怕脚击本身不计分，一记干净利落的扫堂腿或正蹬重击直接踢倒对手，依然是瞬间 `+1000` 分的一击 KO！）。
 - 🤝 **开放的破局**：当前策略面对 **全程静止/极度保守的站立选手** 仍缺乏稳定的高命中破防手段，诚邀大家在 [Issues](../../issues) 中一起交流碰撞！
 
@@ -112,11 +111,11 @@
 ## 🗺️ 六代版本迭代路线与评测
 
 <p align="center">
-  <img src="assets/figures/tech_roadmap.svg" alt="Technical Evolution Roadmap" width="99%"/>
+  <img src="assets/figures/tech_roadmap.svg" alt="乌龟流六代模型演进路线" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="assets/figures/evolution_benchmark.svg" alt="Benchmark Evolution" width="98%"/>
+  <img src="assets/figures/evolution_benchmark.svg" alt="全库胜率、不败率与负场，ONNX 体积和 v6 门禁指标" width="100%"/>
 </p>
 
 ### 开源模型矩阵（均位于 [`checkpoints/`](checkpoints/)）
@@ -161,40 +160,21 @@ bash scripts/eval/run_quick_match.sh \
   outputs/demo_v6_vs_v1
 ```
 
+> [!NOTE]
+> 数据采集阶段依赖源策略产物与回放输入。路径与用法见[动作数据与先验](docs/DATA_PREPARATION.md)。
+
 <details>
-<summary><b>🛠️ 点击展开：从零复现整套训练与导出流水线 (Stage 1 ~ Stage 6)</b></summary>
+<summary><b>训练、导出与评测入口</b></summary>
 
-<br/>
+先配置 [HoloMotion 环境](docs/ENVIRONMENT.md)，再准备对应阶段的输入。各训练脚本注明必填参数和所需中间检查点。
 
-```bash
-source scripts/env_setup.sh
-
-# Stage 1: 零扫腿四模态数据采集 & 32D 球面动作先验 (详见 docs/DATA_PREPARATION.md)
-python scripts/data/harvest_4modal_data.py
-python scripts/data/build_and_train_unified_prior.py
-python scripts/data/verify_prior_gate3.py
-
-# Stage 2: 3-Head 监督热启动 -> 独立专家 PPO -> 60s 闭环联调
-python scripts/train/train_phase2_sl_distill.py
-python scripts/train/train_phase3_specialist_ppo.py
-python scripts/train/train_phase4_e2e_60s.py
-
-# Stage 3: v4 (DeepSquat30s) -> Splay v1 -> v5 (Splay v2-stable)
-python scripts/train/train_phase5a_master_polish.py
-python scripts/train/train_phase5d_splay_headdown.py
-python scripts/train/train_phase5f_antifall_supine.py
-
-# Stage 4: v6 终版 (动态八字 H1 + 双活塞直拳 H3 + 6 类对手联合 PPO)
-python scripts/train/train_phase6a_h1_dynstab_splay.py
-python scripts/train/train_phase6b_h3_v15jab_polish.py
-python scripts/train/train_phase6e_master_v3.py
-
-# Stage 5 & 6: Pass-3D 融合导出单文件 ONNX & 全门禁评测
-python scripts/export/export_splay_v3_master_final.py
-python scripts/eval/eval_phase6a_splay_gate1.py
-python scripts/eval/eval_phase6b_gates23.py
-python scripts/eval/run_all_models_gauntlet_v3.py
-```
+| 阶段 | 入口 |
+| --- | --- |
+| 数据与先验 | [动作数据准备](docs/DATA_PREPARATION.md) |
+| 三头训练 | [监督热启动](scripts/train/train_phase2_sl_distill.py) · [专家 PPO](scripts/train/train_phase3_specialist_ppo.py) · [60 秒联调](scripts/train/train_phase4_e2e_60s.py) |
+| v4 → v5 | [联合精调](scripts/train/train_phase5a_master_polish.py) · [八字抗撞](scripts/train/train_phase5d_splay_headdown.py) · [仰卧恢复](scripts/train/train_phase5f_antifall_supine.py) |
+| v6 | [动态八字](scripts/train/train_phase6a_h1_dynstab_splay.py) · [双活塞直拳](scripts/train/train_phase6b_h3_v15jab_polish.py) · [联合 PPO](scripts/train/train_phase6e_master_v3.py) |
+| 导出与评测 | [Pass-3D 导出](scripts/export/export_splay_v3_master_final.py) · [门禁 1](scripts/eval/eval_phase6a_splay_gate1.py) · [门禁 2/3](scripts/eval/eval_phase6b_gates23.py) · [全库对战](scripts/eval/run_all_models_gauntlet_v3.py) |
 
 </details>
 
@@ -216,6 +196,16 @@ HoloBoxing-Turtle/
 </details>
 
 <img src="assets/figures/divider.svg" width="100%"/>
+
+## 本地检查
+
+| 命令 | 用途 |
+| --- | --- |
+| `make check` | 用 Python 和 Git 运行全部仓库检查 |
+| `make lint` | 检查 Python 语法 |
+| `make audit-privacy` | 检查文件名、内容和受限资产 |
+| `make verify-checksums` | 按 SHA-256 清单校验六代 ONNX |
+| `make quick-match` | 配置 HoloMotion 后运行 v6 对 v1 |
 
 ## 🧩 当前弱点与两大社区心愿
 

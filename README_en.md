@@ -1,14 +1,13 @@
 <div align="center">
 
-<img src="assets/figures/hero_banner.svg" alt="HoloBoxing-Turtle Banner" width="100%"/>
+<img src="assets/figures/hero_banner_en.svg" alt="HoloBoxing-Turtle and key v6 metrics" width="100%"/>
 
 <br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Robot-Unitree%20G1-0ea5e9?style=for-the-badge&logo=robotframework&logoColor=white" alt="Unitree G1"/>
-  <img src="https://img.shields.io/badge/Base-HoloMotion%20V2-2563eb?style=for-the-badge" alt="HoloMotion V2"/>
-  <img src="https://img.shields.io/badge/Gauntlet-211W%20%2F%2031D%20%2F%2055L-10b981?style=for-the-badge" alt="297 Gauntlet"/>
-  <img src="https://img.shields.io/badge/ONNX-11.1%20MB%20%C2%B7%20115.7%20FPS-8b5cf6?style=for-the-badge" alt="ONNX"/>
+  <a href="https://github.com/1835969208/HoloBoxing-Turtle/actions/workflows/ci.yml">
+    <img src="https://github.com/1835969208/HoloBoxing-Turtle/actions/workflows/ci.yml/badge.svg?branch=main" alt="Repository checks"/>
+  </a>
   <img src="https://img.shields.io/badge/License-MIT-475569?style=for-the-badge" alt="MIT"/>
 </p>
 
@@ -55,7 +54,7 @@
 ## 🌱 Origin Story: How Leg Sweeps Birthed the "Turtle Style"
 
 - 🎯 **Serendipitous Discovery**: We originally set out to train **leg combat skills (leg sweeps & chest kicks)** on top of the frozen [HoloMotion V2](https://github.com/HorizonRobotics/HoloMotion) controller. During RL training, an unexpected tactic emerged: holding a wide, low stance safely above the `0.30 m` KO line caused aggressive upright strikers to trip over us into 3-second KOs.
-- 🔥 **Passing the Torch**: Although our team stopped at the preliminaries, we are open-sourcing our **entire training codebase and 6 milestone models** so the community can carry the Turtle Style forward!
+- 🔥 **Passing the Torch**: Although our team stopped at the preliminaries, we are open-sourcing our **training code, fused ONNX exporters, evaluation scripts, and six milestone models** so the community can carry the Turtle Style forward!
 - 🦵 **Our Unfinished Dream — One-Hit-KO Leg Skills**: Even though our leg-skill experiments led us to the Turtle Style, we still hope a competitor out there truly masters a **one-hit-KO leg attack** (a clean leg sweep or explosive front chest kick that topples the opponent straight into a `+1000` KO!).
 - 🤝 **Open Challenge**: Our main limitation is **breaking passive / static upright opponents** consistently—join the discussion in [Issues](../../issues)!
 
@@ -104,11 +103,11 @@
 ## 🗺️ Technical Evolution Roadmap & Benchmarks
 
 <p align="center">
-  <img src="assets/figures/tech_roadmap.svg" alt="Technical Evolution Roadmap" width="99%"/>
+  <img src="assets/figures/tech_roadmap_en.svg" alt="Six generations of Turtle Style" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="assets/figures/evolution_benchmark.svg" alt="Benchmark Evolution" width="98%"/>
+  <img src="assets/figures/evolution_benchmark_en.svg" alt="Gauntlet win rate, non-loss rate and losses, ONNX sizes, and v6 gate metrics" width="100%"/>
 </p>
 
 | Gen | Checkpoint ([`checkpoints/`](checkpoints/)) | Size | Milestone Summary | Key Result |
@@ -118,7 +117,7 @@
 | **v3** | `v3_antipin_v8_fastdrop.onnx` | `23.0 MiB` | `0.6s` safe fast-drop + 30s deep-squat hooks | `PINS64: 82.8%` · `7.45 ms` |
 | **v4** | `v4_unified_v9_deepsquat30s.onnx` | `10.0 MiB` | **Unified 32D Spherical Prior** + Pass-3D fusion | `-56%` size · Official 10: **`8W/2D/0L`** |
 | **v5** | `v5_unified_v9_splay_v2_stable.onnx` | `10.0 MiB` | Head-down splay + anti-backfall gate + supine recovery | 297 Gauntlet: **`67.0%` WR** |
-| **v6 🏆** | **`v6_unified_v9_splay_v3_champ.onnx`** | **`10.6 MiB`** | **Dynamic splay + dual-piston jab + score-deficit gate** | 297 Gauntlet: **`71.0%` WR / `81.5%` NL** |
+| **v6 🏆** | **`v6_unified_v9_splay_v3_champ.onnx`** | **`10.6 MiB`** | **Dynamic splay + dual-piston jab + score-deficit gate** | 297 Gauntlet: **`71.04%` WR / `81.48%` NL** (`211W/31D/55L`) |
 
 <img src="assets/figures/divider.svg" width="100%"/>
 
@@ -142,44 +141,35 @@ bash scripts/eval/run_quick_match.sh \
   outputs/demo_v6_vs_v1
 ```
 
+> [!NOTE]
+> The data collection stage expects source policies and replay inputs. See [Data Preparation](docs/DATA_PREPARATION.md) before running it.
+
 <details>
-<summary><b>🛠️ Click to expand: Full Training &amp; Export Pipeline (Stage 1 ~ Stage 6)</b></summary>
+<summary><b>Training, export &amp; evaluation entry points</b></summary>
 
-<br/>
+Prepare [HoloMotion](docs/ENVIRONMENT.md) and the inputs for the stage you plan to run. The training scripts specify their CLI flags and required intermediate checkpoints.
 
-```bash
-source scripts/env_setup.sh
-
-# Stage 1: 4-Modal Zero-Sweep Data & Unified 32D Spherical Prior
-python scripts/data/harvest_4modal_data.py
-python scripts/data/build_and_train_unified_prior.py
-python scripts/data/verify_prior_gate3.py
-
-# Stage 2: 3-Head SL/DAgger -> Specialist PPO -> 60s Closed-Loop Polish
-python scripts/train/train_phase2_sl_distill.py
-python scripts/train/train_phase3_specialist_ppo.py
-python scripts/train/train_phase4_e2e_60s.py
-
-# Stage 3: v4 (DeepSquat30s) -> Splay v1 -> v5 (Splay v2-stable)
-python scripts/train/train_phase5a_master_polish.py
-python scripts/train/train_phase5d_splay_headdown.py
-python scripts/train/train_phase5f_antifall_supine.py
-
-# Stage 4: v6 Final (Dynamic Splay H1 + Dual-Piston Jab H3 + 6-Family PPO)
-python scripts/train/train_phase6a_h1_dynstab_splay.py
-python scripts/train/train_phase6b_h3_v15jab_polish.py
-python scripts/train/train_phase6e_master_v3.py
-
-# Stage 5 & 6: Pass-3D Fused ONNX Export & Multi-Gate Evaluation
-python scripts/export/export_splay_v3_master_final.py
-python scripts/eval/eval_phase6a_splay_gate1.py
-python scripts/eval/eval_phase6b_gates23.py
-python scripts/eval/run_all_models_gauntlet_v3.py
-```
+| Stage | Entry points |
+| --- | --- |
+| Data & prior | [Data preparation](docs/DATA_PREPARATION.md) |
+| Three-head training | [Supervised warm start](scripts/train/train_phase2_sl_distill.py) · [Specialist PPO](scripts/train/train_phase3_specialist_ppo.py) · [60-second closed-loop training](scripts/train/train_phase4_e2e_60s.py) |
+| v4 → v5 | [Joint fine-tuning](scripts/train/train_phase5a_master_polish.py) · [Splay defense](scripts/train/train_phase5d_splay_headdown.py) · [Supine recovery](scripts/train/train_phase5f_antifall_supine.py) |
+| v6 | [Dynamic splay](scripts/train/train_phase6a_h1_dynstab_splay.py) · [Dual-piston jabs](scripts/train/train_phase6b_h3_v15jab_polish.py) · [Joint PPO](scripts/train/train_phase6e_master_v3.py) |
+| Export & evaluation | [Pass-3D export](scripts/export/export_splay_v3_master_final.py) · [Gate 1](scripts/eval/eval_phase6a_splay_gate1.py) · [Gates 2/3](scripts/eval/eval_phase6b_gates23.py) · [Gauntlet](scripts/eval/run_all_models_gauntlet_v3.py) |
 
 </details>
 
 <img src="assets/figures/divider.svg" width="100%"/>
+
+## Local checks
+
+| Command | Purpose |
+| --- | --- |
+| `make check` | Run repository checks with Python and Git |
+| `make lint` | Check Python syntax |
+| `make audit-privacy` | Scan filenames and content for sensitive data and restricted assets |
+| `make verify-checksums` | Verify all six ONNX files against the SHA-256 manifest |
+| `make quick-match` | Run v6 vs v1 after configuring HoloMotion |
 
 ## 🧩 Open Challenges &amp; Community Wishlist
 

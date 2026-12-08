@@ -16,6 +16,7 @@ Thumbs.db
 
 # Training outputs, datasets, and third-party restricted assets
 outputs/
+/experiments/unified-v9/prior/prior-unified-v9-report.json
 inputs/
 data/
 logs/
@@ -32,3 +33,10 @@ HoloMotion/
 !assets/gifs/*.gif
 !assets/figures/*.svg
 !assets/figures/*.png
+
+# Package the three data pipeline entry points alongside the ignored datasets.
+!/scripts/data/
+/scripts/data/*
+!/scripts/data/harvest_4modal_data.py
+!/scripts/data/build_and_train_unified_prior.py
+!/scripts/data/verify_prior_gate3.py
