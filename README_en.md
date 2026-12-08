@@ -58,6 +58,10 @@
 - 🦵 **Our Unfinished Dream — One-Hit-KO Leg Skills**: Even though our leg-skill experiments led us to the Turtle Style, we still hope a competitor out there truly masters a **one-hit-KO leg attack** (a clean leg sweep or explosive front chest kick that topples the opponent straight into a `+1000` KO!).
 - 🤝 **Open Challenge**: Our main limitation is **breaking passive / static upright opponents** consistently—join the discussion in [Issues](../../issues)!
 
+<p align="center">
+  <a href="assets/figures/turtle_out_poster.png"><img src="assets/figures/turtle_out_poster.png" alt="Turtle Style OUT! illustrated project poster" width="420"/></a>
+</p>
+
 <img src="assets/figures/divider.svg" width="100%"/>
 
 ## 🧠 Tactics & Architecture at a Glance

@@ -60,6 +60,10 @@
 - 🦵 **未竟的腿法梦**：虽然我们阴差阳错走通了乌龟流，但心里依然保留着最初的执念——**衷心希望有选手能真正训练出“一击必杀”的腿部攻击技能**（哪怕脚击本身不计分，一记干净利落的扫堂腿或正蹬重击直接踢倒对手，依然是瞬间 `+1000` 分的一击 KO！）。
 - 🤝 **开放的破局**：当前策略面对 **全程静止/极度保守的站立选手** 仍缺乏稳定的高命中破防手段，诚邀大家在 [Issues](../../issues) 中一起交流碰撞！
 
+<p align="center">
+  <a href="assets/figures/turtle_out_poster.png"><img src="assets/figures/turtle_out_poster.png" alt="乌龟流 OUT！项目漫画海报" width="420"/></a>
+</p>
+
 <img src="assets/figures/divider.svg" width="100%"/>
 
 ## 🧠 一图看懂战术与架构
