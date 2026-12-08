@@ -1,0 +1,18 @@
+{
+  "model": "4A_unified_v9_splay_v3_champ.onnx",
+  "champ_sha256": "f358580f932b11a874da6587d2afa5b9716afc18c76f63981bd727180673cd14",
+  "ort_max_abs_diff": 5.35e-06,
+  "glove_lat_m_boxer": 0.1284,
+  "bullseye_ratio_boxer": 0.9451,
+  "glove_lat_m_mixed": 0.1433,
+  "bullseye_ratio_mixed": 0.8585,
+  "g2_64": "36W/6D/22L",
+  "g2_wr": 0.5625,
+  "g2_nl": 0.6562,
+  "stand16": "14W/0D/2L",
+  "v14m16": "12W/0D/4L",
+  "v10n16": "6W/0D/10L",
+  "c4a_16": "4W/6D/6L",
+  "pins64_wr": 0.8125,
+  "pins64_nl": 0.8906
+}

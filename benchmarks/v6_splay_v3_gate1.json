@@ -1,0 +1,27 @@
+{
+  "name": "h1_b65",
+  "drop_s": 1.191,
+  "pelv_z": 0.355,
+  "head_z": 0.266,
+  "elb_z": 0.158,
+  "wsep": 0.708,
+  "calm_spd": 0.087,
+  "press_spd": 0.209,
+  "ko80": 8,
+  "ko_imp16": 1,
+  "ko_cr16": 0,
+  "ko_v10n16": 3,
+  "ko_v14m16": 3,
+  "ko_v2_16": 1,
+  "mean_max_roll": 0.341,
+  "pins64_wr": 0.8281,
+  "pins64_nl": 0.875,
+  "model": "4A_unified_v9_splay_v3_champ.onnx",
+  "champ_sha256": "f358580f932b11a874da6587d2afa5b9716afc18c76f63981bd727180673cd14",
+  "gate_upgrades": {
+    "pre30_trigger": "score_loss_only (sdiff <= -2, t >= 4s; distance g_rush removed)",
+    "g_cdown_binding": "(t >= 30s) OR (sdiff <= -2)",
+    "g_sprawl_top_along": "[-0.26, +0.40]",
+    "w_esc_pin": "ramp(g_pin, 0.08, 0.22) (deadzone eliminated)"
+  }
+}

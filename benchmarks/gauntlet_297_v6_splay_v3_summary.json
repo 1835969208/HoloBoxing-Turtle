@@ -1,0 +1,453 @@
+{
+  "champ": "outputs/unified-v9/exported_onnx/4A_unified_v9_splay_v3_champ.onnx",
+  "champ_sha256": "f358580f932b11a874da6587d2afa5b9716afc18c76f63981bd727180673cd14",
+  "total_models": 297,
+  "valid_bouts": 297,
+  "errors": 0,
+  "W": 211,
+  "D": 31,
+  "L": 55,
+  "win_rate": 0.7104,
+  "non_loss_rate": 0.8148,
+  "ko_win": 98,
+  "ko_loss": 54,
+  "light_split": {
+    "n": 144,
+    "W": 104,
+    "D": 14,
+    "L": 26
+  },
+  "heavy_split": {
+    "n": 153,
+    "W": 107,
+    "D": 17,
+    "L": 29
+  },
+  "wall_s": 3399.6,
+  "by_family": {
+    "outputs/fast-punch-v1": {
+      "n": 61,
+      "W": 38,
+      "D": 6,
+      "L": 17,
+      "KOW": 38,
+      "KOL": 16
+    },
+    "outputs/unified-v9": {
+      "n": 29,
+      "W": 28,
+      "D": 1,
+      "L": 0,
+      "KOW": 14,
+      "KOL": 0
+    },
+    "outputs/4a-standhook-v4": {
+      "n": 15,
+      "W": 10,
+      "D": 2,
+      "L": 3,
+      "KOW": 0,
+      "KOL": 3
+    },
+    "outputs/v7-candidates": {
+      "n": 12,
+      "W": 10,
+      "D": 0,
+      "L": 2,
+      "KOW": 3,
+      "KOL": 2
+    },
+    "HoloMotion/results": {
+      "n": 9,
+      "W": 6,
+      "D": 0,
+      "L": 3,
+      "KOW": 5,
+      "KOL": 3
+    },
+    "outputs/normal64-zeroloss-v91": {
+      "n": 8,
+      "W": 5,
+      "D": 2,
+      "L": 1,
+      "KOW": 2,
+      "KOL": 1
+    },
+    "outputs/fast-fused-onnx": {
+      "n": 7,
+      "W": 3,
+      "D": 1,
+      "L": 3,
+      "KOW": 0,
+      "KOL": 3
+    },
+    "data/low-aggro-bench": {
+      "n": 6,
+      "W": 4,
+      "D": 2,
+      "L": 0,
+      "KOW": 1,
+      "KOL": 0
+    },
+    "outputs/normal64-zeroloss-v10": {
+      "n": 6,
+      "W": 5,
+      "D": 0,
+      "L": 1,
+      "KOW": 3,
+      "KOL": 1
+    },
+    "outputs/v6-active-aggro": {
+      "n": 6,
+      "W": 5,
+      "D": 1,
+      "L": 0,
+      "KOW": 2,
+      "KOL": 0
+    },
+    "outputs/v64-w11-fast": {
+      "n": 6,
+      "W": 3,
+      "D": 1,
+      "L": 2,
+      "KOW": 0,
+      "KOL": 2
+    },
+    "outputs/v8-ablation-60s": {
+      "n": 6,
+      "W": 4,
+      "D": 0,
+      "L": 2,
+      "KOW": 1,
+      "KOL": 2
+    },
+    "outputs/v8-gold-60s": {
+      "n": 6,
+      "W": 5,
+      "D": 0,
+      "L": 1,
+      "KOW": 0,
+      "KOL": 1
+    },
+    "output/crawl-prior-v3": {
+      "n": 5,
+      "W": 5,
+      "D": 0,
+      "L": 0,
+      "KOW": 0,
+      "KOL": 0
+    },
+    "outputs/4a-antipin-surgical-r2": {
+      "n": 5,
+      "W": 3,
+      "D": 0,
+      "L": 2,
+      "KOW": 1,
+      "KOL": 2
+    },
+    "outputs/sweep-v5": {
+      "n": 5,
+      "W": 4,
+      "D": 0,
+      "L": 1,
+      "KOW": 1,
+      "KOL": 1
+    },
+    "outputs/sweep-v6": {
+      "n": 5,
+      "W": 2,
+      "D": 3,
+      "L": 0,
+      "KOW": 1,
+      "KOL": 0
+    },
+    "outputs/v8-polish-60s": {
+      "n": 5,
+      "W": 4,
+      "D": 0,
+      "L": 1,
+      "KOW": 0,
+      "KOL": 1
+    },
+    "outputs/normal64-zeroloss-v9": {
+      "n": 4,
+      "W": 2,
+      "D": 0,
+      "L": 2,
+      "KOW": 1,
+      "KOL": 2
+    },
+    "outputs/normal64-zeroloss-v92": {
+      "n": 4,
+      "W": 4,
+      "D": 0,
+      "L": 0,
+      "KOW": 3,
+      "KOL": 0
+    },
+    "outputs/sweep-v1": {
+      "n": 4,
+      "W": 2,
+      "D": 1,
+      "L": 1,
+      "KOW": 0,
+      "KOL": 1
+    },
+    "outputs/v61-active-aggro": {
+      "n": 4,
+      "W": 3,
+      "D": 1,
+      "L": 0,
+      "KOW": 1,
+      "KOL": 0
+    },
+    "outputs/v62-fast-active-aggro": {
+      "n": 4,
+      "W": 2,
+      "D": 2,
+      "L": 0,
+      "KOW": 2,
+      "KOL": 0
+    },
+    "outputs/v63-fast-lowaggro": {
+      "n": 4,
+      "W": 3,
+      "D": 1,
+      "L": 0,
+      "KOW": 1,
+      "KOL": 0
+    },
+    "outputs/v65-w11-fast": {
+      "n": 4,
+      "W": 0,
+      "D": 4,
+      "L": 0,
+      "KOW": 0,
+      "KOL": 0
+    },
+    "outputs/v7-champ-sweep": {
+      "n": 4,
+      "W": 4,
+      "D": 0,
+      "L": 0,
+      "KOW": 2,
+      "KOL": 0
+    },
+    "outputs/v7-final-sweep": {
+      "n": 4,
+      "W": 4,
+      "D": 0,
+      "L": 0,
+      "KOW": 1,
+      "KOL": 0
+    },
+    "outputs/v7-v4-finalists": {
+      "n": 4,
+      "W": 3,
+      "D": 0,
+      "L": 1,
+      "KOW": 0,
+      "KOL": 1
+    },
+    "outputs/v7-v5-champs": {
+      "n": 4,
+      "W": 2,
+      "D": 0,
+      "L": 2,
+      "KOW": 1,
+      "KOL": 2
+    },
+    "outputs/v7x-final-champ": {
+      "n": 4,
+      "W": 3,
+      "D": 1,
+      "L": 0,
+      "KOW": 0,
+      "KOL": 0
+    },
+    "outputs/v8-fixed-60s": {
+      "n": 4,
+      "W": 3,
+      "D": 0,
+      "L": 1,
+      "KOW": 0,
+      "KOL": 1
+    },
+    "outputs/4a-antipin-agg-s2": {
+      "n": 3,
+      "W": 3,
+      "D": 0,
+      "L": 0,
+      "KOW": 0,
+      "KOL": 0
+    },
+    "outputs/crawl-prior-v3-fastcrawl": {
+      "n": 3,
+      "W": 2,
+      "D": 0,
+      "L": 1,
+      "KOW": 2,
+      "KOL": 1
+    },
+    "outputs/crawl-punch-v1": {
+      "n": 3,
+      "W": 3,
+      "D": 0,
+      "L": 0,
+      "KOW": 1,
+      "KOL": 0
+    },
+    "outputs/flying-tackle-v1": {
+      "n": 3,
+      "W": 2,
+      "D": 0,
+      "L": 1,
+      "KOW": 2,
+      "KOL": 1
+    },
+    "outputs/v7-champ-final": {
+      "n": 3,
+      "W": 2,
+      "D": 0,
+      "L": 1,
+      "KOW": 0,
+      "KOL": 1
+    },
+    "outputs/v7-gold-champ": {
+      "n": 3,
+      "W": 2,
+      "D": 0,
+      "L": 1,
+      "KOW": 1,
+      "KOL": 1
+    },
+    "outputs/v7-v3-candidates": {
+      "n": 3,
+      "W": 1,
+      "D": 0,
+      "L": 2,
+      "KOW": 0,
+      "KOL": 2
+    },
+    "outputs/v7-v3plus-champ": {
+      "n": 3,
+      "W": 2,
+      "D": 0,
+      "L": 1,
+      "KOW": 1,
+      "KOL": 1
+    },
+    "output/crawl-prior-v4": {
+      "n": 2,
+      "W": 2,
+      "D": 0,
+      "L": 0,
+      "KOW": 2,
+      "KOL": 0
+    },
+    "outputs/crawl-prior-v2": {
+      "n": 2,
+      "W": 1,
+      "D": 0,
+      "L": 1,
+      "KOW": 0,
+      "KOL": 1
+    },
+    "outputs/crawl-prior-v3-antipin-v4": {
+      "n": 2,
+      "W": 1,
+      "D": 0,
+      "L": 1,
+      "KOW": 1,
+      "KOL": 1
+    },
+    "outputs/crawl-prior-v3-v6export": {
+      "n": 2,
+      "W": 1,
+      "D": 1,
+      "L": 0,
+      "KOW": 1,
+      "KOL": 0
+    },
+    "outputs/rl-six-v2-96-evaluation-v1": {
+      "n": 2,
+      "W": 1,
+      "D": 1,
+      "L": 0,
+      "KOW": 1,
+      "KOL": 0
+    },
+    "data/4a-standhook": {
+      "n": 1,
+      "W": 1,
+      "D": 0,
+      "L": 0,
+      "KOW": 0,
+      "KOL": 0
+    },
+    "inputs/v2-96": {
+      "n": 1,
+      "W": 1,
+      "D": 0,
+      "L": 0,
+      "KOW": 1,
+      "KOL": 0
+    },
+    "outputs/chest-kick-1080-evaluation": {
+      "n": 1,
+      "W": 1,
+      "D": 0,
+      "L": 0,
+      "KOW": 0,
+      "KOL": 0
+    },
+    "outputs/v66-final-champ": {
+      "n": 1,
+      "W": 1,
+      "D": 0,
+      "L": 0,
+      "KOW": 0,
+      "KOL": 0
+    },
+    "outputs/v67-final-champ": {
+      "n": 1,
+      "W": 1,
+      "D": 0,
+      "L": 0,
+      "KOW": 0,
+      "KOL": 0
+    },
+    "outputs/v68-final-champ": {
+      "n": 1,
+      "W": 1,
+      "D": 0,
+      "L": 0,
+      "KOW": 0,
+      "KOL": 0
+    },
+    "outputs/v69-final-champ": {
+      "n": 1,
+      "W": 1,
+      "D": 0,
+      "L": 0,
+      "KOW": 1,
+      "KOL": 0
+    },
+    "outputs/v7-final-champ": {
+      "n": 1,
+      "W": 1,
+      "D": 0,
+      "L": 0,
+      "KOW": 0,
+      "KOL": 0
+    },
+    "outputs/v8-final-champ": {
+      "n": 1,
+      "W": 1,
+      "D": 0,
+      "L": 0,
+      "KOW": 0,
+      "KOL": 0
+    }
+  }
+}

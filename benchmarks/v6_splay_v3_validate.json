@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-02T16:09:19.363914+00:00",
+  "status": "PASS",
+  "actual_fps": 115.65647094618254,
+  "qualification_mode": "local",
+  "status_scope": "local interface and runtime compatibility",
+  "format_check": {
+    "expected": "valid self-contained ONNX",
+    "status": "PASS"
+  },
+  "size_check": {
+    "expected": "strictly <50,000,000 bytes",
+    "status": "PASS",
+    "total_bytes": 11106870,
+    "limit_bytes_exclusive": 50000000
+  },
+  "contract_check": {
+    "expected": "holomotion_v2_boxing_obs1097_target_pose225_v1",
+    "status": "PASS",
+    "input_shape": [
+      1,
+      1097
+    ],
+    "output_shape": [
+      1,
+      225
+    ],
+    "history_frames": 10,
+    "frame_offsets": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "source_hashes": {
+      "reference_schema": "a7c6204f85332a384469ffd30325b03d56399e044e510cab2b0556eae1cc42c1",
+      "link_observation": "73fde837113ee92caad0065c0f684ba985d473c6713b7f6217f2f2894bde44e7",
+      "link_actor_packing": "bfb9a21cd75640e845687730e72b416a13ad24612674f3d7c71c8a63925fe4b5"
+    },
+    "output_sanitization": {
+      "nonfinite_components": 0,
+      "orientation_fallback_slots": 0
+    }
+  },
+  "execution_provider": "CUDAExecutionProvider",
+  "error_code": "",
+  "error_reason": "",
+  "lower_controller": {
+    "version": "2.0_link_10500",
+    "command_mode": "VR-5",
+    "model_path": "HoloMotion/models/holomotion-v2/exported/model_10500.onnx"
+  },
+  "chain_benchmark": {
+    "version": "upper_lower_completed_mean5ms_v1",
+    "scope": "single_fighter_upper_observation_inference_decode_lower_observation_inference_cache_target; excludes_output_sanitization_and_physics",
+    "warmup": 10,
+    "iterations": 100,
+    "mean_ms": 8.646295290000001,
+    "p50_ms": 8.6056875,
+    "p95_ms": 8.8169372,
+    "p99_ms": 9.02552228,
+    "maximum_ms": 9.311165,
+    "sanitizer_mean_ms": 0.4652141,
+    "threshold_ms": 5.0,
+    "criterion": "mean_ms <= 5.0; individual tails are diagnostic",
+    "passed": false,
+    "timing_completed": true,
+    "fps": 115.65647094618254,
+    "gpu": "NVIDIA L40",
+    "torch_version": "2.9.1+cu128",
+    "cuda_version": "12.8",
+    "onnxruntime_version": "1.22.0",
+    "gpu_telemetry_before": {
+      "fields": "index,uuid,name,driver_version,pstate,utilization.gpu,memory.used,memory.total,clocks.current.sm,clocks.current.memory,power.draw",
+      "rows": [
+        "0, GPU-fdea1e57-012d-78fa-6615-c1725d33ebee, NVIDIA L40, 535.161.08, P0, 56, 3653, 46068, 2490, 9000, 87.64",
+        "1, GPU-4f4d5023-e606-45cc-a664-458b786cba5d, NVIDIA L40, 535.161.08, P0, 57, 3494, 46068, 2490, 9000, 88.86",
+        "2, GPU-1f160bf0-6cc1-86b8-b326-28fe4b82bf03, NVIDIA A800 80GB PCIe, 535.161.08, P0, 72, 2982, 81920, 1410, 1512, 70.67",
+        "3, GPU-16e682fd-bc74-88bc-26e8-2c31aced2ae7, NVIDIA A800 80GB PCIe, 535.161.08, P0, 75, 2980, 81920, 1410, 1512, 68.93",
+        "4, GPU-94b0bf3f-aa07-c45d-58de-f6c2696bd073, NVIDIA L40, 535.161.08, P0, 12, 2734, 46068, 2490, 9000, 81.38",
+        "5, GPU-421969cd-ac55-e31d-6d8c-e432401cfac0, NVIDIA L40, 535.161.08, P0, 56, 3522, 46068, 2490, 9000, 90.94",
+        "6, GPU-f9a87026-df32-beac-27a7-96aaff0cd8da, NVIDIA L40, 535.161.08, P8, 0, 3, 46068, 210, 405, 32.11",
+        "7, GPU-ab1b247c-b1af-197c-b071-f20b058eb77b, NVIDIA L40, 535.161.08, P0, 59, 3532, 46068, 2490, 9000, 88.78"
+      ],
+      "units": "utilization percent; memory MiB; clocks MHz; power W"
+    },
+    "gpu_telemetry_after": {
+      "fields": "index,uuid,name,driver_version,pstate,utilization.gpu,memory.used,memory.total,clocks.current.sm,clocks.current.memory,power.draw",
+      "rows": [
+        "0, GPU-fdea1e57-012d-78fa-6615-c1725d33ebee, NVIDIA L40, 535.161.08, P0, 56, 3653, 46068, 2490, 9000, 87.04",
+        "1, GPU-4f4d5023-e606-45cc-a664-458b786cba5d, NVIDIA L40, 535.161.08, P0, 57, 3494, 46068, 2490, 9000, 88.16",
+        "2, GPU-1f160bf0-6cc1-86b8-b326-28fe4b82bf03, NVIDIA A800 80GB PCIe, 535.161.08, P0, 73, 2982, 81920, 1410, 1512, 69.84",
+        "3, GPU-16e682fd-bc74-88bc-26e8-2c31aced2ae7, NVIDIA A800 80GB PCIe, 535.161.08, P0, 70, 2980, 81920, 1410, 1512, 68.07",
+        "4, GPU-94b0bf3f-aa07-c45d-58de-f6c2696bd073, NVIDIA L40, 535.161.08, P0, 26, 2734, 46068, 2490, 9000, 87.76",
+        "5, GPU-421969cd-ac55-e31d-6d8c-e432401cfac0, NVIDIA L40, 535.161.08, P0, 58, 3522, 46068, 2490, 9000, 91.18",
+        "6, GPU-f9a87026-df32-beac-27a7-96aaff0cd8da, NVIDIA L40, 535.161.08, P8, 0, 3, 46068, 210, 405, 32.10",
+        "7, GPU-ab1b247c-b1af-197c-b071-f20b058eb77b, NVIDIA L40, 535.161.08, P0, 56, 3532, 46068, 2490, 9000, 88.69"
+      ],
+      "units": "utilization percent; memory MiB; clocks MHz; power W"
+    },
+    "parity_preflight": {
+      "steps": 5,
+      "observation_atol": 3e-05,
+      "observation_rtol": 3e-05,
+      "action_and_cache_atol": 1e-06,
+      "action_and_cache_rtol": 1e-06,
+      "max_observation_error": 3.5762786865234375e-07,
+      "max_binding_action_error": 0
+    },
+    "execution_provider": "CUDAExecutionProvider",
+    "platform": "Linux-5.4.0-42-generic-x86_64-with-glibc2.31",
+    "upper_sha256": "f358580f932b11a874da6587d2afa5b9716afc18c76f63981bd727180673cd14",
+    "lower_sha256": "b0681976135eed572d1d20aefc52ec65c149bdc636f2594a6436fa7136a3fc86",
+    "lower_version": "2.0_link_10500",
+    "model_config_sha256": "e8ad79d65bbe9fa030927dd7f32ef777e6ad8fea8ee825310920f438255f4e10",
+    "batch": 1,
+    "precision": "float32",
+    "fixture": "actual_scene_reset_pose_kinematics_only_no_physics_stepping",
+    "cache": "returned recurrent state; production reset at maximum context length",
+    "sanitization_components": 0,
+    "target_hardware_gate": "RTX 5090 initial round; S600 subsequent round; report GPU is actual hardware",
+    "required_gpu": "RTX 5090",
+    "target_hardware_match": false
+  },
+  "hardware_qualification": {
+    "measured_gpu": "NVIDIA L40",
+    "required_gpu": "RTX 5090",
+    "target_hardware_match": false,
+    "threshold_ms": 5.0,
+    "local_mean_within_budget": false,
+    "official_status": "NOT_EVALUATED",
+    "scope_notice": "These measurements describe this GPU and environment only. Official hardware qualification is not established. Latency cannot be translated by a fixed multiplier."
+  },
+  "champ_sha256": "f358580f932b11a874da6587d2afa5b9716afc18c76f63981bd727180673cd14",
+  "champ_size_bytes": 11106870
+}

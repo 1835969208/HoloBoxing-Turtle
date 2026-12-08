@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans SC', sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="h1Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+    <linearGradient id="h2Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <linearGradient id="h3Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="gateGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf5ff"/>
+      <stop offset="100%" stop-color="#f3e8ff"/>
+    </linearGradient>
+    <linearGradient id="holoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="6" y="6" width="1108" height="548" rx="16" fill="url(#bgGrad)" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="560" y="42" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">HoloBoxing-Turtle (Unified-V9 Splay v3) — System Architecture</text>
+  <text x="560" y="65" text-anchor="middle" font-size="13" fill="#475569">Stateless Single-File ONNX (11.11 MB, Zero Forbidden Ops, 8.65 ms Full-Chain on L40) · Shared 32D Spherical Motion Prior</text>
+
+  <!-- Input Observation Box -->
+  <rect x="30" y="175" width="165" height="190" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  <rect x="30" y="175" width="165" height="34" rx="12" fill="#334155"/>
+  <rect x="30" y="196" width="165" height="13" fill="#334155"/>
+  <text x="112" y="198" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Observation [1, 1097]</text>
+  <text x="44" y="232" font-size="11.5" font-weight="600" fill="#0f172a">• Ego 10-Frame History</text>
+  <text x="54" y="248" font-size="11" fill="#475569">10 × 108 = 1080 dims</text>
+  <text x="44" y="272" font-size="11.5" font-weight="600" fill="#0f172a">• Opponent 5 Keypoints</text>
+  <text x="54" y="288" font-size="11" fill="#475569">5 × 3 = 15 dims (Pelvis Frame)</text>
+  <text x="44" y="312" font-size="11.5" font-weight="600" fill="#0f172a">• Match State</text>
+  <text x="54" y="328" font-size="11" fill="#475569">t_rem (1) + score_diff (1)</text>
+  <text x="112" y="354" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0284c7">50 Hz High-Level Control</text>
+
+  <!-- Arrows from Obs -->
+  <path d="M 195 230 L 238 155" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 195 270 L 238 270" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 195 310 L 238 385" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 112 365 L 112 478 L 238 478" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5,3" fill="none" marker-end="url(#arrowPurple)"/>
+
+  <!-- Head 1: Dynamic Splay -->
+  <rect x="244" y="98" width="275" height="104" rx="12" fill="url(#h1Grad)" stroke="#059669" stroke-width="2"/>
+  <text x="260" y="122" font-size="13.5" font-weight="700" fill="#065f46">Head 1 (H1): Dynamic Figure-8 Splay</text>
+  <text x="260" y="142" font-size="11.5" fill="#064e3b">• 0–30s Low-Posture Head-Down Defense</text>
+  <text x="260" y="160" font-size="11.5" fill="#064e3b">• wsep=0.708m · elb_z=0.158m · head_z=0.266m</text>
+  <text x="260" y="178" font-size="11.5" fill="#064e3b">• Active Roll-Bracing under Impact (ko80: 8/80)</text>
+  <text x="260" y="194" font-size="10.5" font-weight="600" fill="#047857">Phase 6A Trained · 65/35 Weight Soup (h1_b65)</text>
+
+  <!-- Head 2: Frozen 3D Anti-Pin -->
+  <rect x="244" y="218" width="275" height="104" rx="12" fill="url(#h2Grad)" stroke="#ea580c" stroke-width="2"/>
+  <text x="260" y="242" font-size="13.5" font-weight="700" fill="#9a3412">Head 2 (H2): Frozen 3D Anti-Pin Escape</text>
+  <text x="260" y="262" font-size="11.5" fill="#7c2d12">• Instant Reversal When Back-Mounted / Pinned</text>
+  <text x="260" y="280" font-size="11.5" fill="#7c2d12">• Hand-PushUp Buck-Flip &amp; Power-Crawl Tear-Out</text>
+  <text x="260" y="298" font-size="11.5" fill="#7c2d12">• Held-Out PINS64: 89.06% Non-Loss / 81.25% WR</text>
+  <text x="260" y="314" font-size="10.5" font-weight="600" fill="#c2410c">100% Frozen Specialist · Zero Catastrophic Forgetting</text>
+
+  <!-- Head 3: Stand-Up + Dual-Piston Straight Jab -->
+  <rect x="244" y="338" width="275" height="104" rx="12" fill="url(#h3Grad)" stroke="#2563eb" stroke-width="2"/>
+  <text x="260" y="362" font-size="13.5" font-weight="700" fill="#1e40af">Head 3 (H3): 30s Rise + Dual-Piston Jab</text>
+  <text x="260" y="382" font-size="11.5" fill="#1e3a8a">• Anti-Tip Stand-Up Bridge + Dorsal Hammer (vs Crawlers)</text>
+  <text x="260" y="400" font-size="11.5" fill="#1e3a8a">• v15j Resonance-Drive Straight Jab (2.85 Hz, ±2.8cm)</text>
+  <text x="260" y="418" font-size="11.5" fill="#1e3a8a">• Unified Pelvis/Torso Bullseye Ratio: 94.51%</text>
+  <text x="260" y="434" font-size="10.5" font-weight="600" fill="#1d4ed8">Vacuum-Zone Height Switch [0.450, 0.475]m</text>
+
+  <!-- Gate Geometry Box (Bottom) -->
+  <rect x="244" y="456" width="540" height="74" rx="12" fill="url(#gateGrad)" stroke="#7c3aed" stroke-width="2"/>
+  <text x="260" y="478" font-size="13" font-weight="700" fill="#5b21b6">Blindspot-Free 3D Physics Gate Router (gate_geometry.py)</text>
+  <text x="260" y="497" font-size="11" fill="#4c1d95">① 3D Spine Pin Gate (along ∈ [-0.26, +0.40]m, deadzone-free complementary ramp)   ② Anti-Roll Gate (pre-30s only)</text>
+  <text x="260" y="515" font-size="11" fill="#4c1d95">③ Real Score-Deficit Counter Gate (sdiff ≤ -2 triggers instant H3 wake-up)   ④ Dual-Condition Anti-Backfall Squat Gate (G1)</text>
+
+  <!-- Gated Latent Blending Node -->
+  <rect x="562" y="198" width="142" height="144" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="633" y="226" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">Gated Latent</text>
+  <text x="633" y="244" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">Blending</text>
+  <text x="633" y="272" text-anchor="middle" font-size="11" fill="#475569">z ∈ S³¹ (32D Unit</text>
+  <text x="633" y="288" text-anchor="middle" font-size="11" fill="#475569">Hypersphere)</text>
+  <text x="633" y="314" text-anchor="middle" font-size="10.5" font-weight="600" fill="#7c3aed">L2-Normalized</text>
+  <text x="633" y="330" text-anchor="middle" font-size="10.5" fill="#64748b">Smooth Transitions</text>
+
+  <!-- Arrows Heads -> Blending -->
+  <path d="M 519 150 L 556 235" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 519 270 L 556 270" stroke="#ea580c" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 519 390 L 556 305" stroke="#2563eb" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M 633 456 L 633 348" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5,3" fill="none" marker-end="url(#arrowPurple)"/>
+
+  <!-- Shared 32D Decoder -->
+  <rect x="742" y="198" width="150" height="144" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+  <rect x="742" y="198" width="150" height="32" rx="12" fill="#0284c7"/>
+  <rect x="742" y="218" width="150" height="12" fill="#0284c7"/>
+  <text x="817" y="220" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">32D Motion Prior</text>
+  <text x="817" y="254" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">Shared Decoder</text>
+  <text x="817" y="274" text-anchor="middle" font-size="10.5" fill="#475569">4-Modal Zero-Sweep</text>
+  <text x="817" y="290" text-anchor="middle" font-size="10.5" fill="#475569">Pos Err: 1.724 cm</text>
+  <text x="817" y="306" text-anchor="middle" font-size="10.5" fill="#475569">Rot Err: 2.891°</text>
+  <text x="817" y="328" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0369a1">Target Pose [1, 225]</text>
+
+  <path d="M 704 270 L 736 270" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- Frozen HoloMotion V2 + G1 -->
+  <rect x="928" y="168" width="162" height="204" rx="12" fill="url(#holoGrad)" stroke="#0f172a" stroke-width="2"/>
+  <text x="1009" y="198" text-anchor="middle" font-size="13.5" font-weight="700" fill="#38bdf8">Frozen Low-Level</text>
+  <text x="1009" y="218" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">HoloMotion V2</text>
+  <line x1="946" y1="232" x2="1072" y2="232" stroke="#334155" stroke-width="1"/>
+  <text x="1009" y="255" text-anchor="middle" font-size="11" fill="#cbd5e1">5 Future Horizons</text>
+  <text x="1009" y="272" text-anchor="middle" font-size="10.5" fill="#94a3b8">(20/40/60/80/100 ms)</text>
+  <text x="1009" y="296" text-anchor="middle" font-size="11" fill="#cbd5e1">Pelvis + Wrists + Ankles</text>
+  <rect x="944" y="314" width="130" height="42" rx="8" fill="#0284c7"/>
+  <text x="1009" y="333" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Unitree G1 (29-DOF)</text>
+  <text x="1009" y="348" text-anchor="middle" font-size="10" fill="#e0f2fe">200 Hz MuJoCo Physics</text>
+
+  <path d="M 892 270 L 922 270" stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+</svg>

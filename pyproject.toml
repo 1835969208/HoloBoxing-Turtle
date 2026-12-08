@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "turtle-boxing"
+version = "1.0.0"
+description = "HoloBoxing-Turtle: Low-Posture Splay, 3D Anti-Pin Escape & Dual-Piston Jab Strategy for Unitree G1 Humanoid Boxing on HoloMotion"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10,<3.12"
+dependencies = [
+    "numpy>=2.0,<2.3",
+    "scipy>=1.13",
+    "h5py>=3.10",
+    "omegaconf>=2.3.0",
+    "loguru>=0.7.0",
+    "onnx>=1.17.0",
+    "mujoco>=3.5.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

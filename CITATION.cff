@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you find HoloBoxing-Turtle helpful in your research or competition entry, please cite both this repository and HorizonRobotics/HoloMotion."
+title: "HoloBoxing-Turtle: Low-Posture Splay, 3D Anti-Pin Escape & Dual-Piston Jab Strategy for Humanoid Boxing"
+version: 1.0.0
+date-released: 2026-12-08
+license: MIT
+repository-code: "https://github.com/1835969208/HoloBoxing-Turtle"
+keywords:
+  - humanoid-robotics
+  - reinforcement-learning
+  - unitree-g1
+  - holomotion
+  - holoboxing
+  - combat-policy
+references:
+  - type: software
+    title: "HoloMotion: Whole-Body Control Foundation Model & HoloBoxing Benchmark"
+    authors:
+      - name: "Horizon Robotics"
+    url: "https://github.com/HorizonRobotics/HoloMotion"

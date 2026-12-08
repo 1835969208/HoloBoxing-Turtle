@@ -1,0 +1,229 @@
+{
+  "wins": 8,
+  "draws": 2,
+  "losses": 0,
+  "win_rate": 0.8,
+  "non_loss_rate": 1.0,
+  "bouts": [
+    {
+      "side": "red",
+      "opp": "agg84",
+      "result": "DRAW",
+      "end_reason": "TIME",
+      "score_30s": [
+        0,
+        0
+      ],
+      "final_score": [
+        0,
+        0
+      ],
+      "hit_count": [
+        0,
+        0
+      ],
+      "ko_count": [
+        0,
+        0
+      ]
+    },
+    {
+      "side": "red",
+      "opp": "v2_96",
+      "result": "WIN",
+      "end_reason": "KO",
+      "score_30s": [
+        1000,
+        0
+      ],
+      "final_score": [
+        1000,
+        0
+      ],
+      "hit_count": [
+        0,
+        0
+      ],
+      "ko_count": [
+        1,
+        0
+      ]
+    },
+    {
+      "side": "red",
+      "opp": "sw_v3",
+      "result": "WIN",
+      "end_reason": "TIME",
+      "score_30s": [
+        0,
+        0
+      ],
+      "final_score": [
+        51,
+        0
+      ],
+      "hit_count": [
+        51,
+        0
+      ],
+      "ko_count": [
+        0,
+        0
+      ]
+    },
+    {
+      "side": "red",
+      "opp": "v8",
+      "result": "DRAW",
+      "end_reason": "TIME",
+      "score_30s": [
+        0,
+        0
+      ],
+      "final_score": [
+        0,
+        0
+      ],
+      "hit_count": [
+        0,
+        0
+      ],
+      "ko_count": [
+        0,
+        0
+      ]
+    },
+    {
+      "side": "red",
+      "opp": "v10n",
+      "result": "WIN",
+      "end_reason": "KO",
+      "score_30s": [
+        1000,
+        4
+      ],
+      "final_score": [
+        1000,
+        4
+      ],
+      "hit_count": [
+        0,
+        4
+      ],
+      "ko_count": [
+        1,
+        0
+      ]
+    },
+    {
+      "side": "blue",
+      "opp": "agg84",
+      "result": "WIN",
+      "end_reason": "TIME",
+      "score_30s": [
+        0,
+        0
+      ],
+      "final_score": [
+        0,
+        1
+      ],
+      "hit_count": [
+        0,
+        1
+      ],
+      "ko_count": [
+        0,
+        0
+      ]
+    },
+    {
+      "side": "blue",
+      "opp": "v2_96",
+      "result": "WIN",
+      "end_reason": "KO",
+      "score_30s": [
+        0,
+        1000
+      ],
+      "final_score": [
+        0,
+        1000
+      ],
+      "hit_count": [
+        0,
+        0
+      ],
+      "ko_count": [
+        0,
+        1
+      ]
+    },
+    {
+      "side": "blue",
+      "opp": "sw_v3",
+      "result": "WIN",
+      "end_reason": "TIME",
+      "score_30s": [
+        0,
+        0
+      ],
+      "final_score": [
+        0,
+        29
+      ],
+      "hit_count": [
+        0,
+        29
+      ],
+      "ko_count": [
+        0,
+        0
+      ]
+    },
+    {
+      "side": "blue",
+      "opp": "v8",
+      "result": "WIN",
+      "end_reason": "TIME",
+      "score_30s": [
+        0,
+        0
+      ],
+      "final_score": [
+        0,
+        11
+      ],
+      "hit_count": [
+        0,
+        11
+      ],
+      "ko_count": [
+        0,
+        0
+      ]
+    },
+    {
+      "side": "blue",
+      "opp": "v10n",
+      "result": "WIN",
+      "end_reason": "TIME",
+      "score_30s": [
+        16,
+        15
+      ],
+      "final_score": [
+        31,
+        35
+      ],
+      "hit_count": [
+        31,
+        35
+      ],
+      "ko_count": [
+        0,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+envs/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Training outputs, datasets, and third-party restricted assets
+outputs/
+inputs/
+data/
+logs/
+wandb/
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.npz
+*.mp4
+HoloMotion/
+!checkpoints/*.onnx
+!benchmarks/*.json
+!assets/gifs/*.gif
+!assets/figures/*.svg
+!assets/figures/*.png
