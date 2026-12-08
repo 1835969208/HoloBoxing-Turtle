@@ -8,6 +8,12 @@
   <a href="https://github.com/1835969208/HoloBoxing-Turtle/actions/workflows/ci.yml">
     <img src="https://github.com/1835969208/HoloBoxing-Turtle/actions/workflows/ci.yml/badge.svg?branch=main" alt="Repository checks"/>
   </a>
+  <a href="https://www.xiaohongshu.com/discovery/item/6b183ffd000000000f033825?source=webshare&amp;xhsshare=pc_web&amp;xsec_token=ABZs1ZPixS-fHj_QJUKneRt7ZlsrOzEvPhtvaJEtaV6ns=&amp;xsec_source=pc_share">
+    <img src="https://img.shields.io/badge/Xiaohongshu-Strategy%20Post-ff2442?style=for-the-badge" alt="Xiaohongshu Post"/>
+  </a>
+  <a href="mailto:19198259867@163.com">
+    <img src="https://img.shields.io/badge/Email-19198259867%40163.com-0ea5e9?style=for-the-badge" alt="Email"/>
+  </a>
   <img src="https://img.shields.io/badge/License-MIT-475569?style=for-the-badge" alt="MIT"/>
 </p>
 
@@ -17,7 +23,8 @@
   <a href="docs/STRATEGY.md">📖 Architecture</a> ·
   <a href="docs/EVOLUTION.md">📈 Benchmarks</a> ·
   <a href="docs/DATA_PREPARATION.md">📦 Data &amp; Prior</a> ·
-  <a href="docs/ENVIRONMENT.md">⚙️ Environment</a>
+  <a href="docs/ENVIRONMENT.md">⚙️ Environment</a> ·
+  <a href="https://www.xiaohongshu.com/discovery/item/6b183ffd000000000f033825?source=webshare&amp;xhsshare=pc_web&amp;xsec_token=ABZs1ZPixS-fHj_QJUKneRt7ZlsrOzEvPhtvaJEtaV6ns=&amp;xsec_source=pc_share">📕 Xiaohongshu Post</a>
 </p>
 
 </div>
@@ -191,6 +198,13 @@ Prepare [HoloMotion](docs/ENVIRONMENT.md) and the inputs for the stage you plan 
     </td>
   </tr>
 </table>
+
+<img src="assets/figures/divider.svg" width="100%"/>
+
+## 📬 Contact &amp; Community
+
+- 📕 **Xiaohongshu Illustrated Post**: [🐢 Turtle-Style Combat Strategy Share | Horizon Mecha Competition](https://www.xiaohongshu.com/discovery/item/6b183ffd000000000f033825?source=webshare&xhsshare=pc_web&xsec_token=ABZs1ZPixS-fHj_QJUKneRt7ZlsrOzEvPhtvaJEtaV6ns=&xsec_source=pc_share)
+- 📧 **Email**: [19198259867@163.com](mailto:19198259867@163.com) (Open to technical discussions, humanoid RL ideas, and VLA / Embodied AI opportunities!)
 
 <img src="assets/figures/divider.svg" width="100%"/>
 

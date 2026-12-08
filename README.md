@@ -8,6 +8,12 @@
   <a href="https://github.com/1835969208/HoloBoxing-Turtle/actions/workflows/ci.yml">
     <img src="https://github.com/1835969208/HoloBoxing-Turtle/actions/workflows/ci.yml/badge.svg?branch=main" alt="Repository checks"/>
   </a>
+  <a href="https://www.xiaohongshu.com/discovery/item/6b183ffd000000000f033825?source=webshare&amp;xhsshare=pc_web&amp;xsec_token=ABZs1ZPixS-fHj_QJUKneRt7ZlsrOzEvPhtvaJEtaV6ns=&amp;xsec_source=pc_share">
+    <img src="https://img.shields.io/badge/%E5%B0%8F%E7%BA%A2%E4%B9%A6-%E4%B9%8C%E9%BE%9F%E6%B5%81%E7%AD%96%E7%95%A5%E5%88%86%E4%BA%AB-ff2442?style=for-the-badge" alt="小红书帖子"/>
+  </a>
+  <a href="mailto:19198259867@163.com">
+    <img src="https://img.shields.io/badge/Email-19198259867%40163.com-0ea5e9?style=for-the-badge" alt="Email"/>
+  </a>
   <img src="https://img.shields.io/badge/License-MIT-475569?style=for-the-badge" alt="MIT"/>
 </p>
 
@@ -17,7 +23,8 @@
   <a href="docs/STRATEGY.md">📖 架构详解</a> ·
   <a href="docs/EVOLUTION.md">📈 评测报告</a> ·
   <a href="docs/DATA_PREPARATION.md">📦 数据先验</a> ·
-  <a href="docs/ENVIRONMENT.md">⚙️ 环境配置</a>
+  <a href="docs/ENVIRONMENT.md">⚙️ 环境配置</a> ·
+  <a href="https://www.xiaohongshu.com/discovery/item/6b183ffd000000000f033825?source=webshare&amp;xhsshare=pc_web&amp;xsec_token=ABZs1ZPixS-fHj_QJUKneRt7ZlsrOzEvPhtvaJEtaV6ns=&amp;xsec_source=pc_share">📕 小红书分享帖</a>
 </p>
 
 </div>
@@ -235,6 +242,13 @@ HoloBoxing-Turtle/
     </td>
   </tr>
 </table>
+
+<img src="assets/figures/divider.svg" width="100%"/>
+
+## 📬 联系与社区交流 (Contact &amp; Social)
+
+- 📕 **小红书图文分享**：[🐢乌龟流搏击策略分享｜地平线机甲巅峰赛（安的死噶）](https://www.xiaohongshu.com/discovery/item/6b183ffd000000000f033825?source=webshare&xhsshare=pc_web&xsec_token=ABZs1ZPixS-fHj_QJUKneRt7ZlsrOzEvPhtvaJEtaV6ns=&xsec_source=pc_share)
+- 📧 **联系邮箱**：[19198259867@163.com](mailto:19198259867@163.com)（欢迎技术交流、比赛策略探讨与 VLA / 具身智能合作联系！）
 
 <img src="assets/figures/divider.svg" width="100%"/>
 

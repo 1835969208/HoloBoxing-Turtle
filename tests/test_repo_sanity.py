@@ -13,7 +13,10 @@ CHECKPOINTS = ROOT / "checkpoints"
 MEDIA_SUFFIXES = {".onnx", ".gif", ".png", ".jpg", ".jpeg"}
 RESTRICTED_SUFFIXES = {".pt", ".pth", ".h5", ".hdf5", ".npz", ".pkl", ".zip", ".docx", ".mp4"}
 EMAIL = re.compile(r"[\w.+-]+@[\w.-]+\.[a-z]{2,}", re.I)
-ALLOWED_EMAIL = "1835969208@users.noreply.github.com"
+ALLOWED_EMAILS = {
+    "1835969208@users.noreply.github.com",
+    "19198259867@163.com",
+}
 PRIVACY_RULES = {
     "local path": (
         r"(?<![\w/:])/(?:d[a]ta\d+|U[s]ers|h[o]me|Volumes|mnt|scratch|srv|root)/"
@@ -43,7 +46,7 @@ def privacy_findings(value):
         findings.add("local privacy rule")
     if PRIVATE_IPV4.search(value):
         findings.add("private IP")
-    if any(match.group().casefold() != ALLOWED_EMAIL for match in EMAIL.finditer(value)):
+    if any(match.group().casefold() not in ALLOWED_EMAILS for match in EMAIL.finditer(value)):
         findings.add("email")
     return findings
 
