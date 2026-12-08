@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 260" width="1120" height="260" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Noto Sans SC', sans-serif">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#062825"/>
+    </linearGradient>
+    <linearGradient id="accentGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="18%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="85%" cy="80%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Main Banner Card -->
+  <rect x="4" y="4" width="1112" height="252" rx="20" fill="url(#heroBg)" stroke="#1e293b" stroke-width="2"/>
+  <rect x="4" y="4" width="1112" height="252" rx="20" fill="url(#orb1)"/>
+  <rect x="4" y="4" width="1112" height="252" rx="20" fill="url(#orb2)"/>
+
+  <!-- Subtle Grid Lines -->
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <line x1="0" y1="65" x2="1120" y2="65"/>
+    <line x1="0" y1="130" x2="1120" y2="130"/>
+    <line x1="0" y1="195" x2="1120" y2="195"/>
+    <line x1="224" y1="0" x2="224" y2="260"/>
+    <line x1="448" y1="0" x2="448" y2="260"/>
+    <line x1="672" y1="0" x2="672" y2="260"/>
+    <line x1="896" y1="0" x2="896" y2="260"/>
+  </g>
+
+  <!-- Top Pill Tag -->
+  <rect x="405" y="28" width="310" height="26" rx="13" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="560" y="45" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#34d399">UNITREE G1 · HOLOMOTION V2 · OPEN SOURCE</text>
+
+  <!-- Main Title -->
+  <text x="560" y="106" text-anchor="middle" font-size="44" font-weight="800" fill="#ffffff">🐢 HoloBoxing-Turtle</text>
+  <rect x="380" y="122" width="360" height="3.5" rx="2" fill="url(#accentGlow)"/>
+
+  <!-- Subtitle -->
+  <text x="560" y="156" text-anchor="middle" font-size="17" font-weight="600" fill="#e2e8f0">人形机器人“乌龟流”搏击策略：以静制动 · 3D 防骑背反杀 · 双活塞直拳</text>
+
+  <!-- 4 Metric Pills at Bottom -->
+  <g transform="translate(132, 184)">
+    <rect x="0" y="0" width="196" height="46" rx="10" fill="#1e293b" fill-opacity="0.85" stroke="#334155"/>
+    <text x="98" y="20" text-anchor="middle" font-size="15" font-weight="800" fill="#34d399">71.0% WR / 81.5% NL</text>
+    <text x="98" y="37" text-anchor="middle" font-size="10.5" fill="#94a3b8">297 模型官方全库对战</text>
+
+    <rect x="216" y="0" width="196" height="46" rx="10" fill="#1e293b" fill-opacity="0.85" stroke="#334155"/>
+    <text x="314" y="20" text-anchor="middle" font-size="15" font-weight="800" fill="#fb923c">89.1% 防压背不败</text>
+    <text x="314" y="37" text-anchor="middle" font-size="10.5" fill="#94a3b8">PINS64 骑背瞬间顶翻反杀</text>
+
+    <rect x="432" y="0" width="196" height="46" rx="10" fill="#1e293b" fill-opacity="0.85" stroke="#334155"/>
+    <text x="530" y="20" text-anchor="middle" font-size="15" font-weight="800" fill="#38bdf8">94.5% 靶心命中率</text>
+    <text x="530" y="37" text-anchor="middle" font-size="10.5" fill="#94a3b8">2.85 Hz 高频双活塞直拳</text>
+
+    <rect x="648" y="0" width="208" height="46" rx="10" fill="#1e293b" fill-opacity="0.85" stroke="#334155"/>
+    <text x="752" y="20" text-anchor="middle" font-size="15" font-weight="800" fill="#a78bfa">11.1 MB · 115.7 FPS</text>
+    <text x="752" y="37" text-anchor="middle" font-size="10.5" fill="#94a3b8">单文件无状态 ONNX (L40)</text>
+  </g>
+</svg>

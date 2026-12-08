@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 500" width="1140" height="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Noto Sans SC', sans-serif">
+  <defs>
+    <linearGradient id="roadBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="25%" stop-color="#f59e0b"/>
+      <stop offset="55%" stop-color="#0ea5e9"/>
+      <stop offset="85%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <marker id="roadArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b5cf6"/>
+    </marker>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="6" y="6" width="1128" height="488" rx="18" fill="url(#roadBg)" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="570" y="42" text-anchor="middle" font-size="21" font-weight="800" fill="#0f172a">🗺️ 乌龟流六代技术演进路线图 (Technical Evolution Roadmap)</text>
+  <text x="570" y="65" text-anchor="middle" font-size="13" fill="#475569">从腿部技能实验的意外涌现，到 32D 球面先验统一架构与 297 模型全库 71.0% 胜率</text>
+
+  <!-- Central Timeline Backbone (y=255) -->
+  <line x1="65" y1="255" x2="1075" y2="255" stroke="url(#lineGrad)" stroke-width="5" stroke-linecap="round" marker-end="url(#roadArrow)"/>
+
+  <!-- ==================== NODE 1: v1 (Top, x=105) ==================== -->
+  <line x1="105" y1="255" x2="105" y2="208" stroke="#64748b" stroke-width="2"/>
+  <circle cx="105" cy="255" r="11" fill="#ffffff" stroke="#64748b" stroke-width="4"/>
+  <rect x="26" y="92" width="158" height="114" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8"/>
+  <rect x="26" y="92" width="158" height="26" rx="12" fill="#64748b"/>
+  <rect x="26" y="106" width="158" height="12" fill="#64748b"/>
+  <text x="105" y="110" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">v1 · 扫腿意外发现</text>
+  <text x="38" y="136" font-size="11" font-weight="700" fill="#0f172a">Sweep Prototype</text>
+  <text x="38" y="154" font-size="10.5" fill="#475569">• 训练扫堂腿时意外涌现</text>
+  <text x="38" y="170" font-size="10.5" fill="#475569">• 低重心诱使冲拳对手绊倒</text>
+  <text x="38" y="192" font-size="10" font-weight="700" fill="#475569">痛点：怕骑背 / 无法起身</text>
+
+  <!-- ==================== NODE 2: v2 (Bottom, x=255) ==================== -->
+  <line x1="255" y1="255" x2="255" y2="302" stroke="#d97706" stroke-width="2"/>
+  <circle cx="255" cy="255" r="11" fill="#ffffff" stroke="#d97706" stroke-width="4"/>
+  <rect x="176" y="304" width="158" height="114" rx="12" fill="#ffffff" stroke="#f59e0b" stroke-width="1.8"/>
+  <rect x="176" y="304" width="158" height="26" rx="12" fill="#d97706"/>
+  <rect x="176" y="318" width="158" height="12" fill="#d97706"/>
+  <text x="255" y="322" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">v2 · 初代防骑背</text>
+  <text x="188" y="348" font-size="11" font-weight="700" fill="#0f172a">AntiPin-Agg84</text>
+  <text x="188" y="366" font-size="10.5" fill="#475569">• 引入骑背反杀训练数据</text>
+  <text x="188" y="382" font-size="10.5" fill="#475569">• 实现俯卧撑顶翻逆转 KO</text>
+  <text x="188" y="404" font-size="10" font-weight="700" fill="#b45309">痛点：门控有盲区 / 0:0 平局</text>
+
+  <!-- ==================== NODE 3: v3 (Top, x=405) ==================== -->
+  <line x1="405" y1="255" x2="405" y2="208" stroke="#ea580c" stroke-width="2"/>
+  <circle cx="405" cy="255" r="11" fill="#ffffff" stroke="#ea580c" stroke-width="4"/>
+  <rect x="326" y="92" width="158" height="114" rx="12" fill="#ffffff" stroke="#fb923c" stroke-width="1.8"/>
+  <rect x="326" y="92" width="158" height="26" rx="12" fill="#ea580c"/>
+  <rect x="326" y="106" width="158" height="12" fill="#ea580c"/>
+  <text x="405" y="110" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">v3 · 极速稳趴+起身</text>
+  <text x="338" y="136" font-size="11" font-weight="700" fill="#0f172a">AntiPin-v8 (24 MB)</text>
+  <text x="338" y="154" font-size="10.5" fill="#475569">• 0.6s 极速稳趴防坐地护栏</text>
+  <text x="338" y="170" font-size="10.5" fill="#475569">• 30s 自动起身深蹲紧肘摆拳</text>
+  <text x="338" y="192" font-size="10" font-weight="700" fill="#c2410c">PINS64: 82.8% · 多分支偏重</text>
+
+  <!-- ==================== NODE 4: v4 (Bottom, x=555) ==================== -->
+  <line x1="555" y1="255" x2="555" y2="302" stroke="#0284c7" stroke-width="2"/>
+  <circle cx="555" cy="255" r="11" fill="#ffffff" stroke="#0284c7" stroke-width="4"/>
+  <rect x="472" y="304" width="166" height="122" rx="12" fill="#ffffff" stroke="#38bdf8" stroke-width="1.8"/>
+  <rect x="472" y="304" width="166" height="26" rx="12" fill="#0284c7"/>
+  <rect x="472" y="318" width="166" height="12" fill="#0284c7"/>
+  <text x="555" y="322" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">v4 · 架构大统一</text>
+  <text x="484" y="348" font-size="11" font-weight="700" fill="#0f172a">Unified-V9 (10.5 MB)</text>
+  <text x="484" y="366" font-size="10.5" fill="#475569">• 零扫腿四模态 32D 球面先验</text>
+  <text x="484" y="382" font-size="10.5" fill="#475569">• 3-Head 共享 + 3D 无盲区门控</text>
+  <text x="484" y="398" font-size="10.5" fill="#475569">• Pass-3D 融合 (体积 -56%)</text>
+  <text x="484" y="416" font-size="10" font-weight="700" fill="#0369a1">官方 10 场 8W/2D/0L · 138 FPS</text>
+
+  <!-- ==================== NODE 5: v5 (Top, x=710) ==================== -->
+  <line x1="710" y1="255" x2="710" y2="208" stroke="#4f46e5" stroke-width="2"/>
+  <circle cx="710" cy="255" r="11" fill="#ffffff" stroke="#4f46e5" stroke-width="4"/>
+  <rect x="627" y="86" width="166" height="120" rx="12" fill="#ffffff" stroke="#818cf8" stroke-width="1.8"/>
+  <rect x="627" y="86" width="166" height="26" rx="12" fill="#4f46e5"/>
+  <rect x="627" y="100" width="166" height="12" fill="#4f46e5"/>
+  <text x="710" y="104" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">v5 · 八字防翻稳态</text>
+  <text x="639" y="130" font-size="11" font-weight="700" fill="#0f172a">Splay v2-stable</text>
+  <text x="639" y="148" font-size="10.5" fill="#475569">• 低头八字大支撑趴地</text>
+  <text x="639" y="164" font-size="10.5" fill="#475569">• 解除后 30s 侧翻劫持</text>
+  <text x="639" y="180" font-size="10.5" fill="#475569">• 防后仰门控 + 仰卧救回</text>
+  <text x="639" y="198" font-size="10" font-weight="700" fill="#4338ca">297 全库：54.7% → 67.0% WR</text>
+
+  <!-- ==================== NODE 6: v6 Champion (Bottom, x=870) ==================== -->
+  <line x1="870" y1="255" x2="870" y2="298" stroke="#059669" stroke-width="3"/>
+  <circle cx="870" cy="255" r="13" fill="#10b981" stroke="#ffffff" stroke-width="3"/>
+  <rect x="780" y="300" width="180" height="132" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2.4"/>
+  <rect x="780" y="300" width="180" height="28" rx="12" fill="#059669"/>
+  <rect x="780" y="316" width="180" height="12" fill="#059669"/>
+  <text x="870" y="319" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">🏆 v6 · Splay v3 终版</text>
+  <text x="792" y="346" font-size="11" font-weight="700" fill="#064e3b">动态八字 + 双活塞直拳</text>
+  <text x="792" y="364" font-size="10.5" fill="#065f46">• 挤压微调抗撞 (KO80 -27%)</text>
+  <text x="792" y="380" font-size="10.5" fill="#065f46">• 2.85Hz 直拳 (靶心率 94.5%)</text>
+  <text x="792" y="396" font-size="10.5" fill="#065f46">• 真实失分触发 + 零死区防压</text>
+  <text x="792" y="418" font-size="10.5" font-weight="800" fill="#047857">297 全库 71.0% WR / 81.5% NL</text>
+
+  <!-- ==================== NODE 7: Next Community (Top, x=1025) ==================== -->
+  <line x1="1025" y1="255" x2="1025" y2="208" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="4,3"/>
+  <circle cx="1025" cy="255" r="11" fill="#ffffff" stroke="#8b5cf6" stroke-width="3" stroke-dasharray="3,2"/>
+  <rect x="942" y="92" width="166" height="114" rx="12" fill="#faf5ff" stroke="#8b5cf6" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <rect x="942" y="92" width="166" height="26" rx="12" fill="#7c3aed"/>
+  <rect x="942" y="106" width="166" height="12" fill="#7c3aed"/>
+  <text x="1025" y="110" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">🚀 Next · 社区共建</text>
+  <text x="954" y="136" font-size="11" font-weight="700" fill="#4c1d95">破静态靶与意志传承</text>
+  <text x="954" y="154" font-size="10.5" fill="#5b21b6">• 攻势检测动态提前起身</text>
+  <text x="954" y="170" font-size="10.5" fill="#5b21b6">• 切角步法破静态高架防守</text>
+  <text x="954" y="192" font-size="10" font-weight="700" fill="#6d28d9">欢迎 Issue / PR 接力进化！</text>
+
+  <!-- Bottom Legend Bar -->
+  <text x="570" y="468" text-anchor="middle" font-size="11.5" fill="#64748b">💡 全部 6 代里程碑自包含 ONNX 模型（v1 ~ v6）均已收录于 checkpoints/ 目录，支持一键对比评测</text>
+</svg>

@@ -1,108 +1,132 @@
 <div align="center">
 
-# 🐢 HoloBoxing-Turtle
+<img src="assets/figures/hero_banner.svg" alt="HoloBoxing-Turtle Banner" width="100%"/>
 
-**Low-Posture Figure-8 Splay, Blindspot-Free 3D Anti-Pin Reversal & Dual-Piston Straight Jab for Unitree G1 Humanoid Boxing on HoloMotion**
+<br/>
 
 <p align="center">
-  <a href="README.md">简体中文</a> ·
-  <a href="README_en.md"><strong>English</strong></a> ·
-  <a href="docs/STRATEGY.md">Strategy &amp; Architecture (CN)</a> ·
-  <a href="docs/EVOLUTION.md">Benchmarks &amp; Evolution (CN)</a> ·
-  <a href="docs/DATA_PREPARATION.md">Data Prep</a> ·
-  <a href="docs/ENVIRONMENT.md">Environment</a>
+  <img src="https://img.shields.io/badge/Robot-Unitree%20G1-0ea5e9?style=for-the-badge&logo=robotframework&logoColor=white" alt="Unitree G1"/>
+  <img src="https://img.shields.io/badge/Base-HoloMotion%20V2-2563eb?style=for-the-badge" alt="HoloMotion V2"/>
+  <img src="https://img.shields.io/badge/Gauntlet-211W%20%2F%2031D%20%2F%2055L-10b981?style=for-the-badge" alt="297 Gauntlet"/>
+  <img src="https://img.shields.io/badge/ONNX-11.1%20MB%20%C2%B7%20115.7%20FPS-8b5cf6?style=for-the-badge" alt="ONNX"/>
+  <img src="https://img.shields.io/badge/License-MIT-475569?style=for-the-badge" alt="MIT"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Robot-Unitree%20G1%20(29--DOF)-0ea5e9?style=flat-square" alt="Unitree G1"/>
-  <img src="https://img.shields.io/badge/Base%20Framework-HoloMotion%20V2-2563eb?style=flat-square" alt="HoloMotion V2"/>
-  <img src="https://img.shields.io/badge/ONNX-11.11%20MB%20%7C%20115.7%20FPS-10b981?style=flat-square" alt="ONNX"/>
-  <img src="https://img.shields.io/badge/297--Model%20Gauntlet-71.04%25%20WR%20%7C%2081.48%25%20NL-f59e0b?style=flat-square" alt="Benchmark"/>
-  <img src="https://img.shields.io/badge/Python-3.10%20%7C%203.11-3776ab?style=flat-square" alt="Python"/>
-  <img src="https://img.shields.io/badge/License-MIT-64748b?style=flat-square" alt="MIT License"/>
+  <a href="README.md">简体中文</a> ·
+  <b>English</b> ·
+  <a href="docs/STRATEGY.md">📖 Architecture</a> ·
+  <a href="docs/EVOLUTION.md">📈 Benchmarks</a> ·
+  <a href="docs/DATA_PREPARATION.md">📦 Data &amp; Prior</a> ·
+  <a href="docs/ENVIRONMENT.md">⚙️ Environment</a>
 </p>
 
 </div>
 
----
+<img src="assets/figures/divider.svg" width="100%"/>
 
-## 🎬 Live Combat Highlights
-
-All four clips below are rendered directly from the official MuJoCo evaluation engine (`holoboxing.evaluation`) running our final single-file model `v6_unified_v9_splay_v3_champ.onnx`:
+## 🎬 Live MuJoCo Highlights
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/gifs/demo_01_splay_ko_fastpunch.gif" alt="Figure-8 Splay KO FastPunch" width="100%"/><br/>
-      <strong>① Figure-8 Low Splay · 5.56s Counter-Momentum KO vs FastPunch (<code>v14m</code>, 1000:1)</strong>
+      <img src="assets/gifs/demo_01_splay_ko_fastpunch.gif" width="100%"/><br/>
+      <b>🛡️ Stillness Overcomes Motion</b> · <code>5.56s</code> Counter KO vs FastPunch (<code>1000:1</code>)
     </td>
     <td align="center" width="50%">
-      <img src="assets/gifs/demo_02_antipin_reversal_ko.gif" alt="3D Anti-Pin Back-Ride Reversal KO" width="100%"/><br/>
-      <strong>② 3D Anti-Pin Escape · Instant Buck-Flip Reversal KO (<code>PINS64</code> 89.1% Non-Loss)</strong>
+      <img src="assets/gifs/demo_02_antipin_reversal_ko.gif" width="100%"/><br/>
+      <b>🔄 3D Anti-Pin Reversal</b> · Instant Buck-Flip KO (<code>89.1%</code> Non-Loss)
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/gifs/demo_03_post30_piston_jab.gif" alt="Post-30s Stand-Up and Dual-Piston Straight Jab" width="100%"/><br/>
-      <strong>③ Post-30s Breakout Rise · <code>v15j</code> Dual-Piston Straight Jab Win (28:12)</strong>
+      <img src="assets/gifs/demo_03_post30_piston_jab.gif" width="100%"/><br/>
+      <b>🥊 30s Breakout Jab</b> · Stand-Up + <code>2.85 Hz</code> Dual-Piston Jab Win (<code>28:12</code>)
     </td>
     <td align="center" width="50%">
-      <img src="assets/gifs/demo_04_vs_v2_96_zero_loss_ko.gif" alt="Zero-Loss KO vs V2-96 Baseline" width="100%"/><br/>
-      <strong>④ Clean Sweep · 6.22s Zero-Loss KO vs Baseline (<code>V2-96</code>, 1000:0)</strong>
+      <img src="assets/gifs/demo_04_vs_v2_96_zero_loss_ko.gif" width="100%"/><br/>
+      <b>⚡ Zero-Loss Sweep</b> · <code>6.22s</code> Clean KO vs Baseline (<code>1000:0</code>)
     </td>
   </tr>
 </table>
 
----
+<img src="assets/figures/divider.svg" width="100%"/>
 
-## 💡 Origin Story & Why We Open-Source This
+## 🌱 Origin Story: How Leg Sweeps Birthed the "Turtle Style"
 
-1. **An Unexpected Discovery Born from Leg-Skill Exploration**  
-   When we joined the H-Bot / HoloBoxing humanoid combat competition, our original goal was to push humanoid skill boundaries by training **leg combat techniques** (such as leg sweeps and front chest kicks) on top of the frozen [HoloMotion V2](https://github.com/HorizonRobotics/HoloMotion) whole-body controller. During reinforcement learning for leg sweeps, an unexpected emergent behavior appeared: when the robot dropped into a wide, low-center-of-mass stance safely above the `0.30 m` KO height threshold, aggressive upright strikers frequently tripped over our braced low posture and suffered rapid 3-second KOs. From that serendipitous discovery, we systematized the **"Turtle Style" (stillness overcoming motion)** combat paradigm.
-2. **Passing the Torch**  
-   Although our team unfortunately did not advance to the finals, we believe this strategy—and the full engineering stack behind it—is unique and valuable for the humanoid RL community. We are open-sourcing our complete training pipeline, 3D gating geometry, Pass-3D fused ONNX exporters, 6 milestone checkpoints, and evaluation suite so others can carry the Turtle Style forward in future matches and research.
-3. **Honest Limitations & Community Call**  
-   Our main open weakness is **dealing consistently with passive / static upright opponents** (see [Limitations & Open Discussion](#-limitations--open-discussion)). Ideas, discussions, and PRs are warmly welcomed!
+- 🎯 **Serendipitous Discovery**: We originally set out to train **leg combat skills (leg sweeps & chest kicks)** on top of the frozen [HoloMotion V2](https://github.com/HorizonRobotics/HoloMotion) controller. During RL training, an unexpected tactic emerged: holding a wide, low stance safely above the `0.30 m` KO line caused aggressive upright strikers to trip over us into 3-second KOs.
+- 🔥 **Passing the Torch**: Although our team stopped at the preliminaries, we are open-sourcing our **entire training codebase and 6 milestone models** so the community can carry the Turtle Style forward!
+- 🤝 **Open Challenge**: Our main limitation is **breaking passive / static upright opponents** consistently—join the discussion in [Issues](../../issues/new?template=static_opponent_idea.md)!
 
----
+<img src="assets/figures/divider.svg" width="100%"/>
 
-## 🧠 System Architecture (`Unified-V9 Splay v3`)
+## 🧠 Tactics & Architecture at a Glance
 
-Built strictly on top of the frozen **HoloMotion V2** low-level controller (`obs [1, 1097] -> target_pose [1, 225]` at 50 Hz, 200 Hz MuJoCo physics), `Unified-V9 Splay v3` unifies three specialist heads over a **single shared 32D Spherical Latent Motion Prior ($S^{31}$)** routed by differentiable, blindspot-free 3D physical gates:
+```mermaid
+flowchart LR
+    A(["⏱️ 0s Start"]) --> B["🛡️ Head 1 · Figure-8 Low Splay<br/>0.71m Arm Span · Active Roll-Bracing"]
+    B -- "Back-Mounted<br/>(3D Spine Pin Gate)" --> C["🔄 Head 2 · Frozen Anti-Pin<br/>Push-Up Buck-Flip / Crawl Tear-Out"]
+    C -- "Escaped" --> B
+    B -- "t ≥ 30s Breakout<br/>or Score Deficit ≤ -2" --> D["🥊 Head 3 · Rise + Dual-Piston Jab<br/>2.85Hz Straight Jab / Dorsal Hammer"]
+    D -- "Pinned" --> C
+```
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🛡️ Dynamic Splay (Head 1)</h4>
+      <ul>
+        <li><code>1.19s</code> rapid head-down bracing</li>
+        <li>Lateral micro-shift under impact</li>
+        <li>Collision KOs cut by <b>27.3%</b></li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🔄 3D Anti-Pin (Head 2)</h4>
+      <ul>
+        <li>100% frozen specialist, zero forgetting</li>
+        <li>3D spine projection + zero-deadzone ramp</li>
+        <li><b>89.1% non-loss</b> on <code>PINS64</code></li>
+      </ul>
+    </td>
+    <td width="34%" valign="top">
+      <h4>🥊 Piston Jab + Score Gate (Head 3)</h4>
+      <ul>
+        <li><code>2.85 Hz</code> straight jab, <b>94.5%</b> bullseye</li>
+        <li><b>Real score-deficit trigger</b> replaces distance false alarms</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="assets/figures/turtle_architecture.svg" alt="HoloBoxing-Turtle System Architecture" width="98%"/>
+  <img src="assets/figures/turtle_architecture.svg" alt="System Architecture" width="98%"/>
 </p>
 
-- **Head 1 (`H1`) — Dynamic Roll-Bracing Figure-8 Splay (`0–30 s`)**: Settles in `1.19 s` to wide forearm bracing (`wsep = 0.708 m`, `elb_z = 0.158 m`, `head_z = 0.266 m`), dynamically shifting under impact to cut high-pressure collision KOs by **`27.3%`** (`11/80 → 8/80`).
-- **Head 2 (`H2`) — 100% Frozen 3D Anti-Pin Specialist**: Uses 3D spine-axis projection (`along ∈ [-0.26, +0.40] m`) and deadzone-free complementary ramps to trigger explosive push-up buck-flips or crawl tear-outs when back-mounted (**`89.06%` non-loss / `81.25%` win rate** on held-out `PINS64`).
-- **Head 3 (`H3`) — Post-30s Breakout Rise + `v15j` Dual-Piston Straight Jab + Dorsal Hammer**: Grafts a `2.85 Hz` straight piston jab (`±2.8 cm` lateral corridor, **`94.51%`** unified pelvis/torso bullseye ratio) with vacuum-zone target height switching `[0.450, 0.475] m` and a **Real Score-Deficit Counter Gate (`sdiff ≤ -2`)** that wakes up `H3` early only when an opponent genuinely scores on our low posture.
-- **Pass-3D Operator-Fused ONNX**: Stateless single-file **`11.11 MB`** (`< 50 MB` limit), zero forbidden operators, **`8.646 ms` full-chain mean latency (`115.66 FPS`)** on idle NVIDIA L40, `output_sanitization = 0`, `max_abs_diff = 5.35e-6`.
+<img src="assets/figures/divider.svg" width="100%"/>
 
----
+## 🗺️ Technical Evolution Roadmap & Benchmarks
 
-## 📊 Multi-Iteration Checkpoints & Benchmarks
-
-Six milestone `.onnx` checkpoints are included under [`checkpoints/`](checkpoints/) for full ablation and head-to-head comparison:
+<p align="center">
+  <img src="assets/figures/tech_roadmap.svg" alt="Technical Evolution Roadmap" width="99%"/>
+</p>
 
 <p align="center">
   <img src="assets/figures/evolution_benchmark.svg" alt="Benchmark Evolution" width="98%"/>
 </p>
 
-| Version | Checkpoint (`checkpoints/`) | Size | Key Architectural Milestone | Benchmark Highlights |
+| Gen | Checkpoint ([`checkpoints/`](checkpoints/)) | Size | Milestone Summary | Key Result |
 | :---: | :--- | :---: | :--- | :--- |
-| **v1** | `v1_sweep_prototype.onnx` | `3.82 MiB` | `Sweep-v1-v3`: Emergent low-posture prototype from leg-sweep RL | Validated counter-momentum low defense |
-| **v2** | `v2_antipin_agg84.onnx` | `6.65 MiB` | `4A-AntiPin-Agg84`: First low-crawl policy with back-ride reversal | Enabled anti-pin escapes |
-| **v3** | `v3_antipin_v8_fastdrop.onnx` | `22.97 MiB` | `4A-AntiPin-v8`: Safe `0.6 s` fast-drop + `1.2 s` cutoff + 30s squat hooks | `PINS64: 82.8%`; `7.45 ms` full-chain (L40) |
-| **v4** | `v4_unified_v9_deepsquat30s.onnx` | `10.02 MiB` | **`Unified-V9 DeepSquat30s`**: Zero-sweep 4-modal 32D shared prior + 3D blindspot-free gates + Pass-3D fusion | `-56%` size; **`7.22 ms`** L40; Official 10-bout **`8W/2D/0L`**; `PINS64: 89.06%` WR |
-| **v5** | `v5_unified_v9_splay_v2_stable.onnx` | `10.02 MiB` | **`Unified-V9 Splay v2-stable`**: Head-down splay + post-30s anti-roll release + `G1` anti-backfall gate + Phase 5F supine recovery | **297-Model Gauntlet**: `54.7% → 67.00%` WR (`199W/25D/73L`) |
-| **v6 🏆** | **`v6_unified_v9_splay_v3_champ.onnx`** | **`10.59 MiB`** | **`Unified-V9 Splay v3` (Final)**: Dynamic splay + `v15j` dual-piston straight jab + **real score-deficit gate** + deadzone-free anti-pin + 6-family PPO | **297-Model Gauntlet: `211W/31D/55L` (`71.04%` WR / `81.48%` NL)**; `ko80: 8/80`; `94.51%` bullseye; **`8.65 ms`** L40 |
+| **v1** | `v1_sweep_prototype.onnx` | `3.8 MiB` | Emergent low-posture prototype from leg-sweep RL | Counter-momentum proof |
+| **v2** | `v2_antipin_agg84.onnx` | `6.7 MiB` | First low-crawl policy with back-ride reversal | Anti-pin unlocked |
+| **v3** | `v3_antipin_v8_fastdrop.onnx` | `23.0 MiB` | `0.6s` safe fast-drop + 30s deep-squat hooks | `PINS64: 82.8%` · `7.45 ms` |
+| **v4** | `v4_unified_v9_deepsquat30s.onnx` | `10.0 MiB` | **Unified 32D Spherical Prior** + Pass-3D fusion | `-56%` size · Official 10: **`8W/2D/0L`** |
+| **v5** | `v5_unified_v9_splay_v2_stable.onnx` | `10.0 MiB` | Head-down splay + anti-backfall gate + supine recovery | 297 Gauntlet: **`67.0%` WR** |
+| **v6 🏆** | **`v6_unified_v9_splay_v3_champ.onnx`** | **`10.6 MiB`** | **Dynamic splay + dual-piston jab + score-deficit gate** | 297 Gauntlet: **`71.0%` WR / `81.5%` NL** |
 
----
+<img src="assets/figures/divider.svg" width="100%"/>
 
-## 🚀 Quick Start & Full Pipeline
-
-### 1. Setup Environment
+## ⚡ 3-Minute Quick Start
 
 ```bash
 mkdir -p ~/holoboxing_ws && cd ~/holoboxing_ws
@@ -110,47 +134,42 @@ git clone https://github.com/1835969208/HoloBoxing-Turtle.git
 git clone https://github.com/HorizonRobotics/HoloMotion.git
 cd HoloMotion && git checkout f52dd81 && cd ..
 
-cd HoloBoxing-Turtle
-pip install -r requirements.txt
-pip install -e .
-
+cd HoloBoxing-Turtle && pip install -r requirements.txt && pip install -e .
 export HOLOBOXING_ROOT=~/holoboxing_ws
 export HOLOMOTION_ROOT=~/holoboxing_ws/HoloMotion
 source scripts/env_setup.sh
-```
 
-Follow the official [HoloMotion HoloBoxing Guide](https://github.com/HorizonRobotics/HoloMotion/blob/master/holoboxing/README.md) to download the frozen `holomotion-v2` low-level controller and simulation assets.
-
-### 2. Validate & Run a 60s Official Match
-
-```bash
+# Validate contract + benchmark latency + run 60s official match (v6 vs v1)
 bash scripts/eval/run_quick_match.sh \
   checkpoints/v6_unified_v9_splay_v3_champ.onnx \
   checkpoints/v1_sweep_prototype.onnx \
   outputs/demo_v6_vs_v1
 ```
 
-### 3. End-to-End Training & Export Pipeline
+<details>
+<summary><b>🛠️ Click to expand: Full Training &amp; Export Pipeline (Stage 1 ~ Stage 6)</b></summary>
+
+<br/>
 
 ```bash
 source scripts/env_setup.sh
 
-# Stage 1: Zero-Sweep 4-Modal Data & Unified 32D Spherical Motion Prior
+# Stage 1: 4-Modal Zero-Sweep Data & Unified 32D Spherical Prior
 python scripts/data/harvest_4modal_data.py
 python scripts/data/build_and_train_unified_prior.py
 python scripts/data/verify_prior_gate3.py
 
-# Stage 2: 3-Head SL/DAgger Warm-Start -> Specialist PPO -> 60s Closed-Loop Polish
+# Stage 2: 3-Head SL/DAgger -> Specialist PPO -> 60s Closed-Loop Polish
 python scripts/train/train_phase2_sl_distill.py
 python scripts/train/train_phase3_specialist_ppo.py
 python scripts/train/train_phase4_e2e_60s.py
 
-# Stage 3: DeepSquat30s (v4) -> Splay v1 -> Splay v2-stable (v5)
+# Stage 3: v4 (DeepSquat30s) -> Splay v1 -> v5 (Splay v2-stable)
 python scripts/train/train_phase5a_master_polish.py
 python scripts/train/train_phase5d_splay_headdown.py
 python scripts/train/train_phase5f_antifall_supine.py
 
-# Stage 4: Splay v3 Final (v6): Dynamic Splay + v15j Dual-Piston Jab + 6-Family PPO
+# Stage 4: v6 Final (Dynamic Splay H1 + Dual-Piston Jab H3 + 6-Family PPO)
 python scripts/train/train_phase6a_h1_dynstab_splay.py
 python scripts/train/train_phase6b_h3_v15jab_polish.py
 python scripts/train/train_phase6e_master_v3.py
@@ -162,21 +181,21 @@ python scripts/eval/eval_phase6b_gates23.py
 python scripts/eval/run_all_models_gauntlet_v3.py
 ```
 
----
+</details>
 
-## 🔍 Limitations & Open Discussion
+<img src="assets/figures/divider.svg" width="100%"/>
+
+## 🧩 Open Challenge: Static Opponents
 
 > [!WARNING]
-> **Known Weakness — Static / Passive Upright Opponents**:  
-> When an opponent remains completely stationary or keeps a conservative upright high guard, spending the first 30 seconds in low defense compresses our scoring window to the final 30 seconds, where breaking through static upright stances consistently above the `5 N·s / 20 ms` scoring impulse threshold remains an open challenge.
+> **Known Weakness**: Against **completely stationary / passive upright opponents**, spending 30s in low defense leaves only 30s to score, where breaking static guards consistently above `5 N·s / 20 ms` remains unstable.  
+> 👉 **[Share your breakout ideas in Issues!](../../issues/new?template=static_opponent_idea.md)**
 
-If you have ideas on **dynamic early-breakout gating**, **angle-cutting straight jab combinations**, or **self-play curricula against passive defenders**, please open a discussion using our [Strategy Idea Issue Template](../../issues/new?template=static_opponent_idea.md)!
+<img src="assets/figures/divider.svg" width="100%"/>
 
----
+## 🙏 Acknowledgements & Citation
 
-## 🙏 Acknowledgements, Citation & License
-
-This work is built upon **[HorizonRobotics/HoloMotion](https://github.com/HorizonRobotics/HoloMotion)** (HoloBoxing benchmark, frozen whole-body controller, and official evaluation tooling) and the **Unitree G1** humanoid platform. We deeply appreciate the Horizon Robotics team for open-sourcing HoloMotion.
+Built upon **[HorizonRobotics/HoloMotion](https://github.com/HorizonRobotics/HoloMotion)** and **Unitree G1**. Please cite both `HoloMotion` and this repository if you build upon our work:
 
 ```bibtex
 @misc{holomotion2026,
@@ -194,4 +213,6 @@ This work is built upon **[HorizonRobotics/HoloMotion](https://github.com/Horizo
 }
 ```
 
-Released under the **[MIT License](LICENSE)**.
+<div align="center">
+  <sub>Released under the <a href="LICENSE">MIT License</a> · May the Turtle Will Live On 🐢🥊</sub>
+</div>
