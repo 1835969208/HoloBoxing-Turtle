@@ -41,7 +41,7 @@
   <tr>
     <td align="center" width="50%">
       <img src="assets/gifs/demo_03_post30_piston_jab.gif" width="100%"/><br/>
-      <b>🥊 30s 破僵直拳</b> · 自动起身 + <code>2.85 Hz</code> 双活塞直拳完胜 (<code>28:12</code>)
+      <b>🥊 30s 破僵直拳</b> · 八字稳趴准时起身 + <code>2.85 Hz</code> 双活塞直拳零封 (<code>91:0</code>)
     </td>
     <td align="center" width="50%">
       <img src="assets/gifs/demo_04_vs_v2_96_zero_loss_ko.gif" width="100%"/><br/>

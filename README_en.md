@@ -41,7 +41,7 @@
   <tr>
     <td align="center" width="50%">
       <img src="assets/gifs/demo_03_post30_piston_jab.gif" width="100%"/><br/>
-      <b>🥊 30s Breakout Jab</b> · Stand-Up + <code>2.85 Hz</code> Dual-Piston Jab Win (<code>28:12</code>)
+      <b>🥊 30s Breakout Jab</b> · Clean Stand-Up + <code>2.85 Hz</code> Dual-Piston Jab Shutout (<code>91:0</code>)
     </td>
     <td align="center" width="50%">
       <img src="assets/gifs/demo_04_vs_v2_96_zero_loss_ko.gif" width="100%"/><br/>
